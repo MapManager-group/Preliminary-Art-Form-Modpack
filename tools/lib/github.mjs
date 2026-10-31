@@ -8,10 +8,10 @@ export function repository(value) {
 // Keep version strings intact; only the SemVer tag marker "v" is removed.
 export function releaseIdentity(tag,targetId) {
   const m=typeof tag==='string'?tag.match(/^release\/([^/]+)\/([^/]+)$/):null;
-  const invalid=()=>{throw new Error('Release Tag 必须为 release/<target>/a<整数>.<整数>、b<整数>.<整数> 或 v<SemVer>');};
+  const invalid=()=>{throw new Error('Release Tag 必须为 release/<target>/a<整数>.<整数>[.<整数>]、b<整数>.<整数>[.<整数>] 或 v<SemVer>');};
   if(!m||tag.trim()!==tag||!isTargetId(m[1])||m[1]!==targetId)return invalid();
   const label=m[2];
-  if(/^[ab](0|[1-9][0-9]*)\.(0|[1-9][0-9]*)$/.test(label))return {version:label,label,prerelease:true};
+  if(/^[ab](0|[1-9][0-9]*)\.(0|[1-9][0-9]*)(?:\.(0|[1-9][0-9]*))?$/.test(label))return {version:label,label,prerelease:true};
   // SemVer 2.0.0: numeric prerelease identifiers cannot have leading zeroes.
   const semver=label.match(/^v(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)(?:-([0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*))?(?:\+([0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*))?$/);
   if(!semver||semver[4]?.split('.').some(id=>/^[0-9]+$/.test(id)&&id.length>1&&id[0]==='0'))return invalid();

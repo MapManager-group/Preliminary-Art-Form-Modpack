@@ -42,11 +42,12 @@ PR 判断整个分支的累计差异；若先前已修改包源，后续只改�
 | 类型 | `pakku.json` 的 version | Tag | 发布类型 |
 | --- | --- | --- | --- |
 | Alpha | `a1.4` | `release/client-26.2/a1.4` | Pre-release |
+| Alpha 修订版 | `a1.4.1` | `release/client-26.3/a1.4.1` | Pre-release |
 | Beta | `b1.0` | `release/client-26.3/b1.0` | Pre-release |
 | Stable | `1.4.0` | `release/client-26.2/v1.4.0` | 正式 Release |
 | SemVer 预发布 | `1.5.0-beta.1` | `release/client-26.2/v1.5.0-beta.1` | Pre-release |
 
-Alpha / Beta 格式为 `a<主版本>.<次版本>`、`b<主版本>.<次版本>`，数字为非负整数，不使用前导零。`v` 后遵循 [SemVer 2.0.0](https://semver.org/spec/v2.0.0.html)，必须包含主、次、修订三个数字；可带预发布标识及构建元数据。仅含构建元数据的版本仍为正式版。所有版本均按完整字符串比对，不转换或截断。
+Alpha / Beta 格式为 `a<主版本>.<次版本>[.<修订版本>]`、`b<主版本>.<次版本>[.<修订版本>]`，数字为非负整数，不使用前导零。`v` 后遵循 [SemVer 2.0.0](https://semver.org/spec/v2.0.0.html)，必须包含主、次、修订三个数字；可带预发布标识及构建元数据。仅含构建元数据的版本仍为正式版。所有版本均按完整字符串比对，不转换或截断。
 
 创建 Tag 前，先将对应 Target 的 `pakku.json` 中 `version` 更新为表中的完整版本字符串，完成检查和构建，并提交、推送所有正式源文件。示例 Target ID 需先存在于 `workspace.json`；不要给不存在的目标打标签。
 

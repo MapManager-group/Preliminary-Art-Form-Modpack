@@ -166,7 +166,7 @@ test('Release Tag 与 Workspace 共用 Target ID 规则',()=>{
 
 for(const [id,label,version,prerelease] of [
   ['fabric-1.21.1','v0.1.0','0.1.0',false],['neoforge-1.21.1','v0.1.0','0.1.0',false],
-  ...[['a1.4','a1.4',true],['a2.0','a2.0',true],['b1.0','b1.0',true],['b2.3','b2.3',true],['v1.4.0','1.4.0',false],['v1.5.0-beta.1','1.5.0-beta.1',true],['v1.4.0+build-1','1.4.0+build-1',false]].map(v=>['client-26.2',...v]),
+  ...[['a1.4','a1.4',true],['a1.4.1','a1.4.1',true],['a2.0','a2.0',true],['b1.0','b1.0',true],['b1.0.0','b1.0.0',true],['b2.3','b2.3',true],['v1.4.0','1.4.0',false],['v1.5.0-beta.1','1.5.0-beta.1',true],['v1.4.0+build-1','1.4.0+build-1',false]].map(v=>['client-26.2',...v]),
 ])test(`${id}/${label} 支持 Tag 校验、Draft 类型/标题和远端 Apply`,async t=>{
   const f=await setup(t);f.target.id=id;f.runtime.targetId=id;
   await atomicJson(path.join(f.root,'workspace.json'),{targets:[f.target]});
@@ -232,7 +232,7 @@ test('Apply 支持默认 options、根目录配置和脚本，但不能触碰实
 
 
 test('Release 版本拒绝不完整格式、额外路径、前缀重复、前导零与非法 SemVer 标识',()=>{
-  for(const version of ['', 'a', 'b', 'a1', 'b1.0.0', 'a1.4-beta', 'b1.0+meta', 'a01.4', 'b1.00', 'A1.4', 'va1.4', 'vb1.0', '1.4.0', 'v1.4', 'v01.4.0', 'v1.04.0', 'v1.4.00', 'v1.4.0-', 'v1.4.0-beta..1', 'v1.4.0-beta.01', 'v1.4.0-beta_1', 'v1.4.0+', 'v1.4.0+meta..x', 'v1.4.0/extra','a1.4/extra','b1.0\n','a1.4 '])assert.throws(()=>releaseTag(`release/client-26.2/${version}`,'client-26.2'),version);
+  for(const version of ['', 'a', 'b', 'a1', 'a1.4.01', 'b1.0.0.1', 'a1.4-beta', 'b1.0+meta', 'a01.4', 'b1.00', 'A1.4', 'va1.4', 'vb1.0', '1.4.0', 'v1.4', 'v01.4.0', 'v1.04.0', 'v1.4.00', 'v1.4.0-', 'v1.4.0-beta..1', 'v1.4.0-beta.01', 'v1.4.0-beta_1', 'v1.4.0+', 'v1.4.0+meta..x', 'v1.4.0/extra','a1.4/extra','b1.0\n','a1.4 '])assert.throws(()=>releaseTag(`release/client-26.2/${version}`,'client-26.2'),version);
   for(const label of ['a1.4','b1.0','v1.4.0']) {
     assert.throws(()=>releaseTag(`release/client-26.2/${label}`,'client-26.3'));
     assert.throws(()=>releaseTag(`release/bad_target/${label}`,'bad_target'));
