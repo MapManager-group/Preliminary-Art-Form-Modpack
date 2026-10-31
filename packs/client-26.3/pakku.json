@@ -1,6 +1,6 @@
 {
     "name": "Preliminary Art Form",
-    "version": "a1.4",
+    "version": "a1.4.1",
     "description": "A comprehensive building and architectural design modpack.",
     "author": "LorianStudio",
     "projects": {
@@ -249,6 +249,21 @@
         },
         "vEC2jm6I": {
             "side": "SERVER"
+        },
+        "sodium": {
+            "update_strategy": "NONE"
+        },
+        "iris": {
+            "update_strategy": "NONE"
+        },
+        "reeses-sodium-options": {
+            "update_strategy": "NONE"
+        },
+        "sodium-extra": {
+            "update_strategy": "NONE"
+        },
+        "xearo-zh-cn": {
+            "update_strategy": "NONE"
         }
     }
 }

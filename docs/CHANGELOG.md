@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-10-31
+
+### client-26.3 a1.4.1
+
+- Fabric Loader 更新至稳定版 0.20.1
+- 更新所有 26.3 Mod
+- 新增 IMBlocker & Keybind Bug Fixes 以修复 MC-311424、MC-311949
+- 暂时移除 Too Many Shortcuts
+- 移除 Bobby 并重新添加了 Voxy 作为默认支持，Voxy 0.2.20-beta 搭配 Sodium 0.9.2 与 Iris 1.11.7
+- 默认开启资源包“隐藏不兼容警告”
+
+
 ## 2026-10-19
 
 ### Pakku
