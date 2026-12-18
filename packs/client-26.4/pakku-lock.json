@@ -1,0 +1,10 @@
+{
+  "target": "modrinth",
+  "mc_versions": [
+    "26.4"
+  ],
+  "loaders": {
+    "fabric": "0.20.1"
+  },
+  "lockfile_version": 2
+}

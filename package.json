@@ -1,0 +1,27 @@
+{
+  "name": "packsmith-template",
+  "version": "3.0.0-dev.6",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.28.2",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "mp": "packsmith",
+    "menu": "packsmith menu",
+    "bootstrap": "packsmith bootstrap",
+    "targets": "packsmith targets",
+    "intake": "packsmith intake",
+    "review": "packsmith review",
+    "preview": "packsmith preview",
+    "apply": "packsmith apply",
+    "commit": "czg",
+    "check": "packsmith check",
+    "build": "packsmith build"
+  },
+  "devDependencies": {
+    "@packsmith/cli": "3.0.0-dev.6",
+    "czg": "1.14.0"
+  }
+}

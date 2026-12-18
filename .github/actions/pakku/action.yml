@@ -1,0 +1,26 @@
+name: Set up Pakku
+description: Install Java and verify the Pakku JAR pinned by the project being built
+inputs:
+  directory:
+    description: Directory of the checkout to build
+    required: false
+    default: '.'
+runs:
+  using: composite
+  steps:
+    - id: versions
+      shell: bash
+      working-directory: ${{ inputs.directory }}
+      run: |
+        node <<'NODE' >> "$GITHUB_OUTPUT"
+        const { java } = require('./toolchain.json');
+        console.log('distribution=' + (java.distribution ?? 'temurin'));
+        console.log('java=' + (java.version ?? java.major));
+        NODE
+    - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6
+      with:
+        distribution: ${{ steps.versions.outputs.distribution }}
+        java-version: ${{ steps.versions.outputs.java }}
+    - shell: bash
+      working-directory: ${{ inputs.directory }}
+      run: pnpm bootstrap
