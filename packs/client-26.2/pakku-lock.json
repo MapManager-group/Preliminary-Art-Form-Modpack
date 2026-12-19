@@ -1,10 +1,3930 @@
 {
-  "target": "modrinth",
-  "mc_versions": [
-    "26.2"
-  ],
-  "loaders": {
-    "fabric": "0.20.1"
-  },
-  "lockfile_version": 2
+    "target": "modrinth",
+    "mc_versions": [
+        "26.2"
+    ],
+    "loaders": {
+        "fabric": "0.20.1"
+    },
+    "projects": [
+        {
+            "pakku_id": "IIdSwn3cN9bIcwKY",
+            "pakku_links": [
+                "tXa32V3p1s0T1ST3"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "3dskinlayers"
+            },
+            "name": {
+                "modrinth": "3D Skin Layers"
+            },
+            "id": {
+                "modrinth": "zV5r3pPn"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "skinlayers3d-fabric-1.12.0-mc26.2.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/BbFGRqfa/skinlayers3d-fabric-1.12.0-mc26.2.jar",
+                    "id": "BbFGRqfa",
+                    "parent_id": "zV5r3pPn",
+                    "hashes": {
+                        "sha512": "4f0533958f9416e2001823c6b5f2f9706905a1cbc219dc28ac07d81a3c0561a8f53508acd68bfc72f6710415afa7e56dda13ae147f9cea4d2291538353c4f8f0",
+                        "sha1": "5ac1c61b8c143b55010a86538582131a01d7c575"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 1893026,
+                    "date_published": "2026-12-09T20:44:43.651113Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "WE9EpES8aDQ5SRUy",
+            "pakku_links": [
+                "tXa32V3p1s0T1ST3"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "architectury-api"
+            },
+            "name": {
+                "modrinth": "Architectury API"
+            },
+            "id": {
+                "modrinth": "lhGA9TYQ"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "architectury-fabric-21.2.14.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/h0lxxX0G/architectury-fabric-21.2.14.jar",
+                    "id": "h0lxxX0G",
+                    "parent_id": "lhGA9TYQ",
+                    "hashes": {
+                        "sha512": "e9ad3c506d032d4f02573e687e744152d5b0a0fb2ae28e0ab4f603bd6fe5e07a74685f4d091654080643bad391f2656e332ad173670423c0da7377516ae82eb0",
+                        "sha1": "1a054becf6d01d7e1957e760e04189bbd99b41ab"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 654032,
+                    "date_published": "2026-11-24T17:21:26.857079Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "4pTELiIO5g7xur99",
+            "pakku_links": [
+                "az8NyXl9Un8gRABT",
+                "PAfdHfZOes7OxGDs"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "autoreconnectrf"
+            },
+            "name": {
+                "modrinth": "Auto Reconnect Reforged"
+            },
+            "id": {
+                "modrinth": "PRy8Khga"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "autoreconnectrf-fabric-3.103.2+26.2.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/PRy8Khga/versions/uuU8kWgn/autoreconnectrf-fabric-3.103.2+26.2.jar",
+                    "id": "uuU8kWgn",
+                    "parent_id": "PRy8Khga",
+                    "hashes": {
+                        "sha512": "317a11071538680048654a82405cee1279f5fbd4db495c1321b626de84bc41b0ddc32eea544c14bcb4974227f3016db3620fe64ead06944de993bf4304028d54",
+                        "sha1": "bf8c174c53b4668e80958c41679e25121bfdb70f"
+                    },
+                    "required_dependencies": [
+                        "1eAoo2KR",
+                        "mOgUt4GM"
+                    ],
+                    "size": 106209,
+                    "date_published": "2026-09-12T02:23:59.495540Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "uHW6s7177MzagwDM",
+            "pakku_links": [
+                "tXa32V3p1s0T1ST3"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "axiom"
+            },
+            "name": {
+                "modrinth": "Axiom"
+            },
+            "id": {
+                "modrinth": "N6n5dqoA"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "Axiom-6.2.1-for-MC26.2.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/N6n5dqoA/versions/XIjHxoBk/Axiom-6.2.1-for-MC26.2.jar",
+                    "id": "XIjHxoBk",
+                    "parent_id": "N6n5dqoA",
+                    "hashes": {
+                        "sha512": "5a7e8b6fa569e0a6f3e9f6e3c3dd3d7ac1b07492c102140408611c5013c503bb5ebfda893a5c3c2d7c520d0549c3c3ad6010d2a4e365097678da80ca5ab53dc3",
+                        "sha1": "efc2c22de332bafb95b9c5fafcea727690f0e826"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 46274235,
+                    "date_published": "2026-12-12T02:54:15.088469Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "s0QBOyzWt3kzEIs3",
+            "pakku_links": [
+                "tXa32V3p1s0T1ST3"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "better-mc-screenshots"
+            },
+            "name": {
+                "modrinth": "Better MC Screenshots"
+            },
+            "id": {
+                "modrinth": "oRvsIBeW"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "BetterScreenShots-1.12+26.2.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/oRvsIBeW/versions/bRBpNvko/BetterScreenShots-1.12+26.2.jar",
+                    "id": "bRBpNvko",
+                    "parent_id": "oRvsIBeW",
+                    "hashes": {
+                        "sha512": "0b1636d8c2c898ef44a0c34e251767b28f3a970e6d433d2a420e07b10ba803f7b4ab7caa39fd70720febe4a224fbe3e372518569a8f5b5c5df74655766da35de",
+                        "sha1": "d9274f36a3656beae81adbf255d8818cbffbe5d1"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 269179,
+                    "date_published": "2026-10-31T22:05:19.581996Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "pOWac55P9A4O5TFc",
+            "pakku_links": [
+                "tXa32V3p1s0T1ST3"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "bettersearch"
+            },
+            "name": {
+                "modrinth": "Better Search"
+            },
+            "id": {
+                "modrinth": "URxm65AM"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "bettersearch-fabric-26.2-1.6.4.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/URxm65AM/versions/kkrA6t6k/bettersearch-fabric-26.2-1.6.4.jar",
+                    "id": "kkrA6t6k",
+                    "parent_id": "URxm65AM",
+                    "hashes": {
+                        "sha512": "b2540602ee8ff62c039352d0c464564ec23053608b939abc0a336aaba89b959feac953dc79fc53c6078c8a76249a657ccc6138c59bfddeb18218fa9809f75cb7",
+                        "sha1": "9ab372a265ff166579b9973d8575d5aa54833c19"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 733845,
+                    "date_published": "2026-11-14T04:27:37.393031Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "ZlZWLV3fwjn9xPc1",
+            "pakku_links": [
+                "tXa32V3p1s0T1ST3"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "bettergrassify"
+            },
+            "name": {
+                "modrinth": "BetterGrassify"
+            },
+            "id": {
+                "modrinth": "m5T5xmUy"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "BetterGrassify-1.8.7+fabric.26.2.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/m5T5xmUy/versions/r4yqxYQl/BetterGrassify-1.8.7+fabric.26.2.jar",
+                    "id": "r4yqxYQl",
+                    "parent_id": "m5T5xmUy",
+                    "hashes": {
+                        "sha512": "7b70e796cea2ee57a6022108092517b6aa39d5a19b8da1de26685ae53b8fbb4717cd91ee1d232c54efa8e210ebe9b760d3dab79bf9a5fdb5ae75d97b461a1fab",
+                        "sha1": "0f4a890d07402280686a518579fa9fa02309e315"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 88858,
+                    "date_published": "2026-06-17T00:44:15.716424Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "JsJOF9CYU9FZnhNl",
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "bobby"
+            },
+            "name": {
+                "modrinth": "Bobby"
+            },
+            "id": {
+                "modrinth": "M08ruV16"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "bobby-5.2.15+mc26.2.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/M08ruV16/versions/KLiFVFju/bobby-5.2.15+mc26.2.jar",
+                    "id": "KLiFVFju",
+                    "parent_id": "M08ruV16",
+                    "hashes": {
+                        "sha512": "25261b02b2db7f969de5c7013b7e223508a9e6005d61f287911af30c0fecd06c40df1e3cb4d6f7b714093f6b8ecffb5dfba25726c370ef3a0a74dcebf7711631",
+                        "sha1": "7acb26634632894b95ef09c06503c7cc8f04b90b"
+                    },
+                    "required_dependencies": [],
+                    "size": 867357,
+                    "date_published": "2026-07-12T08:43:26.616328Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "otiivylXPbmplX09",
+            "pakku_links": [
+                "538Hur49P5eD1vaF",
+                "tXa32V3p1s0T1ST3"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "capes"
+            },
+            "name": {
+                "modrinth": "Capes"
+            },
+            "id": {
+                "modrinth": "89Wsn8GD"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "capes-1.5.11+26.2.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/89Wsn8GD/versions/ou6uEXQY/capes-1.5.11+26.2.jar",
+                    "id": "ou6uEXQY",
+                    "parent_id": "89Wsn8GD",
+                    "hashes": {
+                        "sha512": "260a95398c2a9e31b1deb9da0cc8e97310acb08219785b590116070f963aef4ca834342f03c8c31640a204bcb2c67861c83fe9c056be1b9df8b8d970980b0e91",
+                        "sha1": "dc142c4f00435d299fa94d7d3558c70da9da5c04"
+                    },
+                    "required_dependencies": [
+                        "Ha28R6CL",
+                        "P7dR8mSH"
+                    ],
+                    "size": 77630,
+                    "date_published": "2026-06-16T19:01:46.904343Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "AXww3b0R4zPmzCD7",
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "chatanimation"
+            },
+            "name": {
+                "modrinth": "Chat Animation [Smooth Chat]"
+            },
+            "id": {
+                "modrinth": "DnNYdJsx"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "chatanimation-fabric-1.3.6+mc26.2.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/DnNYdJsx/versions/e335UeRs/chatanimation-fabric-1.3.6+mc26.2.jar",
+                    "id": "e335UeRs",
+                    "parent_id": "DnNYdJsx",
+                    "hashes": {
+                        "sha512": "f7ada654f678720233424da6488ea64ec8bb676a38c6ea1a0565ec1c2eb5980aae7d333d78c0371bdd8aa27e243201497ac0d196c224633f3a44796d23bd6a18",
+                        "sha1": "022c0090663a59230fd30c7c25e4b55853f59bcd"
+                    },
+                    "required_dependencies": [],
+                    "size": 424974,
+                    "date_published": "2026-12-14T14:06:38.886753Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "l5HdfgFmeipQgQ04",
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "chat-heads"
+            },
+            "name": {
+                "modrinth": "Chat Heads"
+            },
+            "id": {
+                "modrinth": "Wb5oqrBJ"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "chat_heads-1.3.3-fabric-26.1.jar",
+                    "mc_versions": [
+                        "26.1",
+                        "26.1.1",
+                        "26.1.2",
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/dQkQFVxA/chat_heads-1.3.3-fabric-26.1.jar",
+                    "id": "dQkQFVxA",
+                    "parent_id": "Wb5oqrBJ",
+                    "hashes": {
+                        "sha512": "b5687d8898948526aa37ed2e6982a1a1b2d1829a6a2b82aeb11d8cf9148fd2c35e6a329c104eeb5d377b0b353a69635044bd01596a10b5b2be38d9fd5cd11ff9",
+                        "sha1": "5f27dbbd4294dcf7fad1fb9528ea69031821f6f9"
+                    },
+                    "required_dependencies": [],
+                    "size": 98565,
+                    "date_published": "2026-11-22T17:51:02.397613Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "EdEOG5FpukpWmewY",
+            "pakku_links": [
+                "uJZXvGgNmk7r8uRF"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "chat-tools"
+            },
+            "name": {
+                "modrinth": "Chat Tools"
+            },
+            "id": {
+                "modrinth": "pbnlOdwp"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "chattools-v2.4.6+26.2-fabric.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/pbnlOdwp/versions/bATQtJ46/chattools-v2.4.6+26.2-fabric.jar",
+                    "id": "bATQtJ46",
+                    "parent_id": "pbnlOdwp",
+                    "hashes": {
+                        "sha512": "e7343c7eba4f3f963d49bf60fd2702283c572a55f17e5494e322a2fd29460a8d26cb0be9c353261d0b70056d4935a2be079c25b32ca3b545d7ce4b421c908f27",
+                        "sha1": "fa3a3084da90c4f72a100acd5b4edacc04260e89"
+                    },
+                    "required_dependencies": [
+                        "9s6osm5g"
+                    ],
+                    "size": 707017,
+                    "date_published": "2026-12-11T05:10:39.952931Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "uJZXvGgNmk7r8uRF",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "cloth-config"
+            },
+            "name": {
+                "modrinth": "Cloth Config API"
+            },
+            "id": {
+                "modrinth": "9s6osm5g"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "cloth-config-26.2.171.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/22sdCgYy/cloth-config-26.2.171.jar",
+                    "id": "22sdCgYy",
+                    "parent_id": "9s6osm5g",
+                    "hashes": {
+                        "sha512": "b6c9b7dcf5775887d8416c7741372967a48bbad526ededd147e1814153893f8d9265d451023f543540719b6768a8c9d5ffba57abaccffb6fa12832a9bc5f9eb3",
+                        "sha1": "e9783ed95ab0b152b3aa3df8751c102e664f8573"
+                    },
+                    "required_dependencies": [],
+                    "size": 1136028,
+                    "date_published": "2026-12-13T10:41:37.014212Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "rJkoIRn0yR4OHJAK",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "collective"
+            },
+            "name": {
+                "modrinth": "Collective"
+            },
+            "id": {
+                "modrinth": "e0M1UDsY"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "collective-26.2.0-8.67.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "forge",
+                        "neoforge",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/RlwQ4RGd/collective-26.2.0-8.67.jar",
+                    "id": "RlwQ4RGd",
+                    "parent_id": "e0M1UDsY",
+                    "hashes": {
+                        "sha512": "933fdf01efed0b2652dcd69d2606201909f349ffae9b05b4df9cec1fae3ed4009f1811d666acc71a3626bd7ea2908cd5be8735b65616940d6ddb64dab554e53a",
+                        "sha1": "10fa02f71c89845d62cb9adc73c0bb641a46eae3"
+                    },
+                    "required_dependencies": [],
+                    "size": 1333274,
+                    "date_published": "2026-10-26T23:23:54.527093Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "RxFQ8Dfb0hF5yxOI",
+            "pakku_links": [
+                "PAfdHfZOes7OxGDs"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "commandkeys"
+            },
+            "name": {
+                "modrinth": "Command Keys"
+            },
+            "id": {
+                "modrinth": "65UyswbY"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "commandkeys-fabric-3.103.3+26.2.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/65UyswbY/versions/giYl7YkT/commandkeys-fabric-3.103.3+26.2.jar",
+                    "id": "giYl7YkT",
+                    "parent_id": "65UyswbY",
+                    "hashes": {
+                        "sha512": "72b38a652bb57eabf4f6c1f47e213d2e2cbdb9e510f2c793037770c2f705598236baa22763b3f101641efbe5e05c75893148944e61cfe40a39c2177cda4ef9d7",
+                        "sha1": "d8d95ad97bb3dd7ac51ed30b8f9166d57bb1d500"
+                    },
+                    "required_dependencies": [
+                        "mOgUt4GM"
+                    ],
+                    "size": 269386,
+                    "date_published": "2026-12-05T01:22:54.372140Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "3WjZu7T2NoqJUN2X",
+            "type": "MOD",
+            "side": "SERVER",
+            "slug": {
+                "modrinth": "c2me-fabric"
+            },
+            "name": {
+                "modrinth": "Concurrent Chunk Management Engine (Fabric)"
+            },
+            "id": {
+                "modrinth": "VSNURh3q"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "c2me-fabric-mc26.2-0.4.2-alpha.0.73.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "alpha",
+                    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/LUiKaxGQ/c2me-fabric-mc26.2-0.4.2-alpha.0.73.jar",
+                    "id": "LUiKaxGQ",
+                    "parent_id": "VSNURh3q",
+                    "hashes": {
+                        "sha512": "69b3b5cc0cc451f968e6c7cf157a4cdd29a0f79b54d1a706368b709ff949e359691979958d3e98ea26eb431a0473ca94bec0a869e203bdcdbcda475d90759d37",
+                        "sha1": "7cbdace5483f186ed832a90cd6029f7b19497346"
+                    },
+                    "required_dependencies": [],
+                    "size": 4107184,
+                    "date_published": "2026-11-26T14:44:22.022929Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "rrVVWmhqyJoy4xVN",
+            "pakku_links": [
+                "tXa32V3p1s0T1ST3"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "continuity"
+            },
+            "name": {
+                "modrinth": "Continuity"
+            },
+            "id": {
+                "modrinth": "1IjD5062"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "continuity-3.0.1+26.2.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/1IjD5062/versions/mgUN5Xz2/continuity-3.0.1+26.2.jar",
+                    "id": "mgUN5Xz2",
+                    "parent_id": "1IjD5062",
+                    "hashes": {
+                        "sha512": "3436b39fcdddce87f8eda0f35095067477636df2667195df3cb8eae2d002d3ff8ac44de97332668ee50e13ad91be5c532cbc6121878f1e6c904c98c1c9c67c0b",
+                        "sha1": "8fa8bc108e84158b0828a4aa59bf906d31676eec"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 1040013,
+                    "date_published": "2026-06-16T20:37:54.326739Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "EFkJlUOdd3c3UWtI",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "debugify"
+            },
+            "name": {
+                "modrinth": "Debugify"
+            },
+            "id": {
+                "modrinth": "QwxR6Gcd"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "debugify-26.2.0.1.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/QwxR6Gcd/versions/p9lCmVmH/debugify-26.2.0.1.jar",
+                    "id": "p9lCmVmH",
+                    "parent_id": "QwxR6Gcd",
+                    "hashes": {
+                        "sha512": "83ab90cdabee7e9994a8ef80be9ede971a8508157f176a61b5e13b34cb38d68f8d3f245946822bffcd32c064257da59ced8a438ed5f681ec9721255b7f4f434d",
+                        "sha1": "6c21e7639c4f6c1a9587dd82f31ff2811289ef87"
+                    },
+                    "required_dependencies": [],
+                    "size": 371602,
+                    "date_published": "2026-09-24T14:41:17.883391Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "p6Z5tavHn6kMrQti",
+            "pakku_links": [
+                "tXa32V3p1s0T1ST3"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "dynamic-fps"
+            },
+            "name": {
+                "modrinth": "Dynamic FPS"
+            },
+            "id": {
+                "modrinth": "LQ3K71Q1"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "dynamic-fps-3.11.11+minecraft-26.2.0-fabric.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/Sv2umZQf/dynamic-fps-3.11.11+minecraft-26.2.0-fabric.jar",
+                    "id": "Sv2umZQf",
+                    "parent_id": "LQ3K71Q1",
+                    "hashes": {
+                        "sha512": "bbd98e33eec00923313e84205462b9891b183cda4badfc1299be47d90f49b870fa361470535931a411c2f5119e0f91929e145e40404ff6886ea857c74d352d37",
+                        "sha1": "9da23813071eb74d1a15519d8ce5a9d1e0421005"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 190167,
+                    "date_published": "2026-12-08T16:27:01.006649Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "yvE5dxJio1pq9GsZ",
+            "pakku_links": [
+                "tXa32V3p1s0T1ST3",
+                "az8NyXl9Un8gRABT"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "enhancedtooltips"
+            },
+            "name": {
+                "modrinth": "EnhancedTooltips"
+            },
+            "id": {
+                "modrinth": "8H6RXl2q"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "EnhancedTooltips-1.11.0+fabric.26.2.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/8H6RXl2q/versions/O9Mm6drR/EnhancedTooltips-1.11.0+fabric.26.2.jar",
+                    "id": "O9Mm6drR",
+                    "parent_id": "8H6RXl2q",
+                    "hashes": {
+                        "sha512": "1268848838f942f9d9e714afda8e6073cdffd326d13da3467ffa546ecd9444e0ce838221ed4631ee2233b059e1f8ab488f26a323cfc3210c9193161fa407058d",
+                        "sha1": "427521160dea57d7b8f508f7836e97a13971b2b9"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH",
+                        "1eAoo2KR"
+                    ],
+                    "size": 246176,
+                    "date_published": "2026-10-06T10:22:01.514304Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "tXa32V3p1s0T1ST3",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "fabric-api"
+            },
+            "name": {
+                "modrinth": "Fabric API"
+            },
+            "id": {
+                "modrinth": "P7dR8mSH"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "fabric-api-0.161.2+26.2.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/DObWGuFb/fabric-api-0.161.2+26.2.jar",
+                    "id": "DObWGuFb",
+                    "parent_id": "P7dR8mSH",
+                    "hashes": {
+                        "sha512": "65591eb493e3061a1b1a626ccd97af6f40cf7d5884eea1a7ec98200b026028090ab9b922ad1f4287a1e4ada213979f928467dc474ad70e655c1a48ef462f8271",
+                        "sha1": "8f9e9b7263127296ff1c607b3944138599ce9919"
+                    },
+                    "required_dependencies": [],
+                    "size": 2574552,
+                    "date_published": "2026-12-13T12:01:50.283025Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "538Hur49P5eD1vaF",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "fabric-language-kotlin"
+            },
+            "name": {
+                "modrinth": "Fabric Language Kotlin"
+            },
+            "id": {
+                "modrinth": "Ha28R6CL"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+                    "mc_versions": [
+                        "1.14",
+                        "1.14.1",
+                        "1.14.2",
+                        "1.14.3",
+                        "1.14.4",
+                        "1.15",
+                        "1.15.1",
+                        "1.15.2",
+                        "1.16",
+                        "1.16.1",
+                        "1.16.2",
+                        "1.16.3",
+                        "1.16.4",
+                        "1.16.5",
+                        "1.17",
+                        "1.17.1",
+                        "1.18",
+                        "1.18.1",
+                        "1.18.2",
+                        "1.19",
+                        "1.19.1",
+                        "1.19.2",
+                        "1.19.3",
+                        "1.19.4",
+                        "1.20",
+                        "1.20.1",
+                        "1.20.2",
+                        "1.20.3",
+                        "1.20.4",
+                        "1.20.5",
+                        "1.20.6",
+                        "1.21",
+                        "1.21.1",
+                        "1.21.2",
+                        "1.21.3",
+                        "1.21.4",
+                        "1.21.5",
+                        "1.21.6",
+                        "1.21.7",
+                        "1.21.8",
+                        "1.21.9",
+                        "1.21.10",
+                        "1.21.11",
+                        "26.1",
+                        "26.1.1",
+                        "26.1.2",
+                        "26.2",
+                        "26.3",
+                        "26.4",
+                        "26.4.1"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+                    "id": "5gm6MHc3",
+                    "parent_id": "Ha28R6CL",
+                    "hashes": {
+                        "sha512": "abba59557a24f1a8d01d5d34106bea4ab3af5e20a3329ca09ec838247105eacdcadf8c6bbf8c94a7849623df6b28efab17dd6fbe3729a57c83af982db6e9aac7",
+                        "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b"
+                    },
+                    "required_dependencies": [],
+                    "size": 8344584,
+                    "date_published": "2026-12-02T13:36:17.580590Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "6ojL7ehhztEReKo4",
+            "pakku_links": [
+                "tXa32V3p1s0T1ST3"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "flashback"
+            },
+            "name": {
+                "modrinth": "Flashback"
+            },
+            "id": {
+                "modrinth": "4das1Fjq"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "Flashback-0.43.6-for-MC26.2.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/4das1Fjq/versions/Um7qd3Na/Flashback-0.43.6-for-MC26.2.jar",
+                    "id": "Um7qd3Na",
+                    "parent_id": "4das1Fjq",
+                    "hashes": {
+                        "sha512": "e8421105bd85ba28b9986d26dace7a29d340872796a5d9709cbc28c6c82263765fe6dac5d21f3b4f357c0f1d571d57eede104d69d5768b8809325cb54a75f946",
+                        "sha1": "5ac1873f4cd400a0347131c78f074391f9f94bed"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 201210776,
+                    "date_published": "2026-09-25T04:13:26.533276Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "DYo2oN1GI2a0zXVT",
+            "pakku_links": [
+                "538Hur49P5eD1vaF",
+                "tXa32V3p1s0T1ST3"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "fzzy-config"
+            },
+            "name": {
+                "modrinth": "Fzzy Config"
+            },
+            "id": {
+                "modrinth": "hYykXjDp"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "fzzy_config-0.7.7+26.2.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/tZ4vc79R/fzzy_config-0.7.7+26.2.jar",
+                    "id": "tZ4vc79R",
+                    "parent_id": "hYykXjDp",
+                    "hashes": {
+                        "sha512": "fb8f7f838eaf469e5e545132f264a9f6cdc36bb99a4a7e1ce77f9915a2aa7b7e630692103169a64f55dbe5e5c9a224e0b026a98a027c6c13a819727ef2dde57e",
+                        "sha1": "0edaa24407199f73895550a027455df6012c368b"
+                    },
+                    "required_dependencies": [
+                        "Ha28R6CL",
+                        "P7dR8mSH"
+                    ],
+                    "size": 2395514,
+                    "date_published": "2026-09-15T02:45:18.126879Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "qModYTPd5tUyub1u",
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "immediatelyfast"
+            },
+            "name": {
+                "modrinth": "ImmediatelyFast"
+            },
+            "id": {
+                "modrinth": "5ZwdcRci"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "ImmediatelyFast-Fabric-1.16.6+26.2.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/PzdmDwx6/ImmediatelyFast-Fabric-1.16.6+26.2.jar",
+                    "id": "PzdmDwx6",
+                    "parent_id": "5ZwdcRci",
+                    "hashes": {
+                        "sha512": "dc7950874ae3451af60e279292d60d87050744cfb730155dfa66e161b8fc3365351d99139d39f27606394f218616a6c3a26dd968725a00cc44f1b8ca3f54ea44",
+                        "sha1": "6b38eaad1e168843c278ced01b9b12ba60509dec"
+                    },
+                    "required_dependencies": [],
+                    "size": 108472,
+                    "date_published": "2026-12-14T18:50:09.775335Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "TXYvH2ggknZajcT8",
+            "pakku_links": [
+                "oBCe0jOGN8SI0TTP"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "iris"
+            },
+            "name": {
+                "modrinth": "Iris Shaders"
+            },
+            "id": {
+                "modrinth": "YL57xq9U"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "iris-fabric-1.11.4+mc26.2.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/gxZWWnKH/iris-fabric-1.11.4+mc26.2.jar",
+                    "id": "gxZWWnKH",
+                    "parent_id": "YL57xq9U",
+                    "hashes": {
+                        "sha512": "dee955580976aebc92373f5c2d88398ad1019b043c6254a41fe7ab8a6ca3a5ff29d58df2b22ec43a31198beb769e814658eef06fbf980066a2e2c216eeafd32a",
+                        "sha1": "bd0b24731a94b8fe164531e6345718d30ab08ed2"
+                    },
+                    "required_dependencies": [
+                        "AANobbMI"
+                    ],
+                    "size": 2821616,
+                    "date_published": "2026-09-13T00:02:58.127328Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "OsnU9C6NmZ6uk0bm",
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "ixeris"
+            },
+            "name": {
+                "modrinth": "Ixeris"
+            },
+            "id": {
+                "modrinth": "p8RJPJIC"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "Ixeris-4.7.1+26.2-fabric.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/FjHHi7Ya/Ixeris-4.7.1+26.2-fabric.jar",
+                    "id": "FjHHi7Ya",
+                    "parent_id": "p8RJPJIC",
+                    "hashes": {
+                        "sha512": "613dd29d899e216d891bbb30baa35bb502716a833224a9d2cee9a20c86cd7cde709fd2870f2dcf23020f587a69060783691d4f4ff73f88b5c92e70c1554902b0",
+                        "sha1": "9dc551e3785cc7719d026bfb2dd624388378939d"
+                    },
+                    "required_dependencies": [],
+                    "size": 771883,
+                    "date_published": "2026-12-14T08:18:23.188203Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "BEvcwbQjbgyLQDrq",
+            "pakku_links": [
+                "tXa32V3p1s0T1ST3"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "jade"
+            },
+            "name": {
+                "modrinth": "Jade 🔍"
+            },
+            "id": {
+                "modrinth": "nvQzSEkH"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "Jade-mc26.2-Fabric-26.2.11.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/ue8CO97w/Jade-mc26.2-Fabric-26.2.11.jar",
+                    "id": "ue8CO97w",
+                    "parent_id": "nvQzSEkH",
+                    "hashes": {
+                        "sha512": "730e07dd5cbbf850ba0e7fd4852b528867d3e2fc2de63b156c89eee9ee6dd92d882b744f97fe724f2aa0afc5b468577486d9558f80d3e46cc5fa133ba241b9c9",
+                        "sha1": "101668371882c3413531025373f5d91b63e26dd0"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 1043764,
+                    "date_published": "2026-08-15T00:01:23.656205Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "FLX3gH1s7be3dLnw",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "jasione"
+            },
+            "name": {
+                "modrinth": "Jasione"
+            },
+            "id": {
+                "modrinth": "qlDkBPij"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "jasione-1.1.0+26.1.2-fabric.jar",
+                    "mc_versions": [
+                        "26.1",
+                        "26.1.1",
+                        "26.1.2",
+                        "26.2",
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/qlDkBPij/versions/UsGAobfL/jasione-1.1.0+26.1.2-fabric.jar",
+                    "id": "UsGAobfL",
+                    "parent_id": "qlDkBPij",
+                    "hashes": {
+                        "sha512": "9ff2b8b5cc24508629d60554a5bb91a515b8500a27f83c0f7948a6ba61b9eab7e472827a494dbe5912fc8292c01816cacf6096a35593347e973b91b168fe2d95",
+                        "sha1": "ea4557257cdd016122de7c7a2c4dbe97c4645859"
+                    },
+                    "required_dependencies": [],
+                    "size": 748808,
+                    "date_published": "2026-12-16T10:16:13.010843Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "f5eu6Sk8aOddj78J",
+            "pakku_links": [
+                "tXa32V3p1s0T1ST3"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "mcwifipnp"
+            },
+            "name": {
+                "modrinth": "LAN World Plug-n-Play (mcwifipnp)"
+            },
+            "id": {
+                "modrinth": "RTWpcTBp"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "mcwifipnp-2.1.3-26.2-fabric.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/RTWpcTBp/versions/6kaBzAJ1/mcwifipnp-2.1.3-26.2-fabric.jar",
+                    "id": "6kaBzAJ1",
+                    "parent_id": "RTWpcTBp",
+                    "hashes": {
+                        "sha512": "7d2597f7f7f8124aad082310e6c8841b2cb27d8dfae706a3804fc1b69e28b9f38cd247d64196c463f461d5431ec58fba08779f37025f9ac008890b4d4142fb6a",
+                        "sha1": "498205a36d5983f8d8e5113e2b927a6a6bfaf92d"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 128487,
+                    "date_published": "2026-09-02T09:10:08.251228Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "QPp1PcwqoR0eY4Zc",
+            "pakku_links": [
+                "tXa32V3p1s0T1ST3"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "lambdynamiclights"
+            },
+            "name": {
+                "modrinth": "LambDynamicLights - Dynamic Lights"
+            },
+            "id": {
+                "modrinth": "yBW8D80W"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "lambdynamiclights-4.12.5+26.2.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "neoforge",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/mE0BPty8/lambdynamiclights-4.12.5+26.2.jar",
+                    "id": "mE0BPty8",
+                    "parent_id": "yBW8D80W",
+                    "hashes": {
+                        "sha512": "5ccc5a758a5c47dd8345e23c3395717d95feb3607c34dfe64fa40f07666966d4d4e4f48f4d87322f8be482cddf6b4d3ac2b848d33f54871aa658df1e8432e08e",
+                        "sha1": "b929671a2e64c0fe8c125b6186c9b2e8f34500e2"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 1344549,
+                    "date_published": "2026-12-07T22:54:39.449669Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "05JS8LJ43Oz6rvn7",
+            "pakku_links": [
+                "tXa32V3p1s0T1ST3"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "language-reload"
+            },
+            "name": {
+                "modrinth": "Language Reload"
+            },
+            "id": {
+                "modrinth": "uLbm7CG6"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "language-reload-1.7.8+26.2.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/uLbm7CG6/versions/doGx6rSt/language-reload-1.7.8+26.2.jar",
+                    "id": "doGx6rSt",
+                    "parent_id": "uLbm7CG6",
+                    "hashes": {
+                        "sha512": "a52f0276f737bec32374a9db82677411483854ccb700502db8b9d8d9074d47408a8c3cbb44dc858b1192f58d5a59aa98031416876cc91d5ad5ae18fc03f33468",
+                        "sha1": "3d5a85a0804aef395d3dffb0ee69acf634f4464c"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 79500,
+                    "date_published": "2026-10-04T00:32:54.922974Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "2ZkrEmZZOpYMsm4Y",
+            "pakku_links": [
+                "l8I1dyrXL2XkUGbl"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "litematica"
+            },
+            "name": {
+                "modrinth": "Litematica"
+            },
+            "id": {
+                "modrinth": "bEpr0Arc"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "litematica-fabric-26.2-0.28.9.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/bEpr0Arc/versions/6SxL1vUL/litematica-fabric-26.2-0.28.9.jar",
+                    "id": "6SxL1vUL",
+                    "parent_id": "bEpr0Arc",
+                    "hashes": {
+                        "sha512": "e488c0944c45732bd84916f14876460fa1b971a68179dd57c8cdcf145ef61b529a8572578cd90c452f96052adfa06bde0b3fd8b25a3ced5e6806b083d0d7b8c2",
+                        "sha1": "311b15d05c31f74c8dbe64bb85e228729b5e4a0c"
+                    },
+                    "required_dependencies": [
+                        "GcWjdA9I"
+                    ],
+                    "size": 1978800,
+                    "date_published": "2026-11-30T23:52:13.120865Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "tW3wgCCXMEo3TqC1",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "lithium"
+            },
+            "name": {
+                "modrinth": "Lithium"
+            },
+            "id": {
+                "modrinth": "gvQqBUqZ"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "lithium-fabric-0.25.3+mc26.2.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/f7vZ0VWU/lithium-fabric-0.25.3+mc26.2.jar",
+                    "id": "f7vZ0VWU",
+                    "parent_id": "gvQqBUqZ",
+                    "hashes": {
+                        "sha512": "148b638f3c6229fbaf487120a2344a0af5e411a5aa6533d5db9d75da0a8c0d8304f63eb4cca13f4d03b2c9b4c23d559dd74c1d832422ef8a3087bd005e62a8bd",
+                        "sha1": "435ad0289209bb72195e7a423756a03f5dfa5a9a"
+                    },
+                    "required_dependencies": [],
+                    "size": 912850,
+                    "date_published": "2026-07-29T12:19:55.348704Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "eBzi3UF88qTWmyx2",
+            "pakku_links": [
+                "tXa32V3p1s0T1ST3"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "locator-heads"
+            },
+            "name": {
+                "modrinth": "Locator Heads"
+            },
+            "id": {
+                "modrinth": "L4pt5egz"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "locator-heads-2.4.2.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/L4pt5egz/versions/OPUaj8dP/locator-heads-2.4.2.jar",
+                    "id": "OPUaj8dP",
+                    "parent_id": "L4pt5egz",
+                    "hashes": {
+                        "sha512": "388c9d80279b0ed03cd0f6daae214a6a47062b41d4de395b8dc72f025d703609418b506749e309b1e91c5d1b34a81f4aee452aed849bb802c618e5b703037714",
+                        "sha1": "328230d24a17214ddfb6f8f6f27d824fe6c23706"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 37388,
+                    "date_published": "2026-07-19T08:59:45.648273Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "l8I1dyrXL2XkUGbl",
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "malilib"
+            },
+            "name": {
+                "modrinth": "MaLiLib"
+            },
+            "id": {
+                "modrinth": "GcWjdA9I"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "malilib-fabric-26.2-0.29.7.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/GcWjdA9I/versions/BnTeF91q/malilib-fabric-26.2-0.29.7.jar",
+                    "id": "BnTeF91q",
+                    "parent_id": "GcWjdA9I",
+                    "hashes": {
+                        "sha512": "9af615d3ded3e5536e91de5b8d67610542159fc0f4981be24d06f687cbfc4f9afeb4f5ba562bf7c3521573f41c179cb1d452fa08086f3ccd61127dde8bff6fed",
+                        "sha1": "d4c1cdc1b85d4f601a3d39c93b832dcf48e640df"
+                    },
+                    "required_dependencies": [],
+                    "size": 2091776,
+                    "date_published": "2026-11-30T23:29:29.192337Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "2PaSzjO1hkNqbjwk",
+            "pakku_links": [
+                "l8I1dyrXL2XkUGbl"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "minihud"
+            },
+            "name": {
+                "modrinth": "MiniHUD"
+            },
+            "id": {
+                "modrinth": "UMxybHE8"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "minihud-fabric-26.2-0.40.8.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/UMxybHE8/versions/jL8mfKwK/minihud-fabric-26.2-0.40.8.jar",
+                    "id": "jL8mfKwK",
+                    "parent_id": "UMxybHE8",
+                    "hashes": {
+                        "sha512": "8d5841d0ba11b2934d72e8c2140fec482a8485bcbcb0fd0f29bda2db7aca3eb8a375e72914ad39787081f3f066e700333d8af61988ca5f7e2e15755e4264ab79",
+                        "sha1": "2297ac98c437dddd74aaa12c970712e9780f9d0a"
+                    },
+                    "required_dependencies": [
+                        "GcWjdA9I"
+                    ],
+                    "size": 939377,
+                    "date_published": "2026-11-30T23:41:45.385873Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "6rK7dwV2fC1tnpxa",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "mod-loading-screen"
+            },
+            "name": {
+                "modrinth": "Mod Loading Screen"
+            },
+            "id": {
+                "modrinth": "xAGJ6rQS"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "mod-loading-screen-1.0.5.jar",
+                    "mc_versions": [
+                        "1.0",
+                        "1.1",
+                        "1.10",
+                        "1.10-pre1",
+                        "1.10-pre2",
+                        "1.10.1",
+                        "1.10.2",
+                        "1.11",
+                        "1.11-pre1",
+                        "1.11.1",
+                        "1.11.2",
+                        "1.12",
+                        "1.12-pre1",
+                        "1.12-pre2",
+                        "1.12-pre3",
+                        "1.12-pre4",
+                        "1.12-pre5",
+                        "1.12-pre6",
+                        "1.12-pre7",
+                        "1.12.1",
+                        "1.12.1-pre1",
+                        "1.12.2",
+                        "1.12.2-pre1",
+                        "1.12.2-pre2",
+                        "1.13",
+                        "1.13-pre1",
+                        "1.13-pre10",
+                        "1.13-pre2",
+                        "1.13-pre3",
+                        "1.13-pre4",
+                        "1.13-pre5",
+                        "1.13-pre6",
+                        "1.13-pre7",
+                        "1.13-pre8",
+                        "1.13-pre9",
+                        "1.13.1",
+                        "1.13.1-pre1",
+                        "1.13.1-pre2",
+                        "1.13.2",
+                        "1.13.2-pre1",
+                        "1.13.2-pre2",
+                        "1.14",
+                        "1.14-pre1",
+                        "1.14-pre2",
+                        "1.14-pre3",
+                        "1.14-pre4",
+                        "1.14-pre5",
+                        "1.14.1",
+                        "1.14.1-pre1",
+                        "1.14.1-pre2",
+                        "1.14.2",
+                        "1.14.2-pre1",
+                        "1.14.2-pre2",
+                        "1.14.2-pre3",
+                        "1.14.2-pre4",
+                        "1.14.3",
+                        "1.14.3-pre1",
+                        "1.14.3-pre2",
+                        "1.14.3-pre3",
+                        "1.14.3-pre4",
+                        "1.14.4",
+                        "1.14.4-pre1",
+                        "1.14.4-pre2",
+                        "1.14.4-pre3",
+                        "1.14.4-pre4",
+                        "1.14.4-pre5",
+                        "1.14.4-pre6",
+                        "1.14.4-pre7",
+                        "1.15",
+                        "1.15-pre1",
+                        "1.15-pre2",
+                        "1.15-pre3",
+                        "1.15-pre4",
+                        "1.15-pre5",
+                        "1.15-pre6",
+                        "1.15-pre7",
+                        "1.15.1",
+                        "1.15.1-pre1",
+                        "1.15.2",
+                        "1.15.2-pre1",
+                        "1.15.2-pre2",
+                        "1.16",
+                        "1.16-pre1",
+                        "1.16-pre2",
+                        "1.16-pre3",
+                        "1.16-pre4",
+                        "1.16-pre5",
+                        "1.16-pre6",
+                        "1.16-pre7",
+                        "1.16-pre8",
+                        "1.16-rc1",
+                        "1.16.1",
+                        "1.16.2",
+                        "1.16.2-pre1",
+                        "1.16.2-pre2",
+                        "1.16.2-pre3",
+                        "1.16.2-rc1",
+                        "1.16.2-rc2",
+                        "1.16.3",
+                        "1.16.3-rc1",
+                        "1.16.4",
+                        "1.16.4-pre1",
+                        "1.16.4-pre2",
+                        "1.16.4-rc1",
+                        "1.16.5",
+                        "1.16.5-rc1",
+                        "1.17",
+                        "1.17-pre1",
+                        "1.17-pre2",
+                        "1.17-pre3",
+                        "1.17-pre4",
+                        "1.17-pre5",
+                        "1.17-rc1",
+                        "1.17-rc2",
+                        "1.17.1",
+                        "1.17.1-pre1",
+                        "1.17.1-pre2",
+                        "1.17.1-pre3",
+                        "1.17.1-rc1",
+                        "1.17.1-rc2",
+                        "1.18",
+                        "1.18-pre1",
+                        "1.18-pre2",
+                        "1.18-pre3",
+                        "1.18-pre4",
+                        "1.18-pre5",
+                        "1.18-pre6",
+                        "1.18-pre7",
+                        "1.18-pre8",
+                        "1.18-rc1",
+                        "1.18-rc2",
+                        "1.18-rc3",
+                        "1.18-rc4",
+                        "1.18.1",
+                        "1.18.1-pre1",
+                        "1.18.1-rc1",
+                        "1.18.1-rc2",
+                        "1.18.1-rc3",
+                        "1.18.2",
+                        "1.18.2-pre1",
+                        "1.18.2-pre2",
+                        "1.18.2-pre3",
+                        "1.18.2-rc1",
+                        "1.19",
+                        "1.19-pre1",
+                        "1.19-pre2",
+                        "1.19-pre3",
+                        "1.19-pre4",
+                        "1.19-pre5",
+                        "1.19-rc1",
+                        "1.19-rc2",
+                        "1.19.1",
+                        "1.19.1-pre1",
+                        "1.19.1-pre2",
+                        "1.19.1-pre3",
+                        "1.19.1-pre4",
+                        "1.19.1-pre5",
+                        "1.19.1-pre6",
+                        "1.19.1-rc1",
+                        "1.19.1-rc2",
+                        "1.19.1-rc3",
+                        "1.19.2",
+                        "1.19.2-rc1",
+                        "1.19.2-rc2",
+                        "1.19.3",
+                        "1.19.3-pre1",
+                        "1.19.3-pre2",
+                        "1.19.3-pre3",
+                        "1.19.3-rc1",
+                        "1.19.3-rc2",
+                        "1.19.3-rc3",
+                        "1.19.4",
+                        "1.19.4-pre1",
+                        "1.19.4-pre2",
+                        "1.19.4-pre3",
+                        "1.19.4-pre4",
+                        "1.19.4-rc1",
+                        "1.19.4-rc2",
+                        "1.19.4-rc3",
+                        "1.2.1",
+                        "1.2.2",
+                        "1.2.3",
+                        "1.2.4",
+                        "1.2.5",
+                        "1.20",
+                        "1.20-pre1",
+                        "1.20-pre2",
+                        "1.20-pre3",
+                        "1.20-pre4",
+                        "1.20-pre5",
+                        "1.20-pre6",
+                        "1.20-pre7",
+                        "1.20-rc1",
+                        "1.20.1",
+                        "1.20.1-rc1",
+                        "1.20.2",
+                        "1.20.2-pre1",
+                        "1.20.2-pre2",
+                        "1.20.2-pre3",
+                        "1.20.2-pre4",
+                        "1.20.2-rc1",
+                        "1.20.2-rc2",
+                        "1.20.3",
+                        "1.20.3-pre1",
+                        "1.20.3-pre2",
+                        "1.20.3-pre3",
+                        "1.20.3-pre4",
+                        "1.20.3-rc1",
+                        "1.20.4",
+                        "1.20.4-rc1",
+                        "1.20.5",
+                        "1.20.5-pre1",
+                        "1.20.5-pre2",
+                        "1.20.5-pre3",
+                        "1.20.5-pre4",
+                        "1.20.5-rc1",
+                        "1.20.5-rc2",
+                        "1.20.5-rc3",
+                        "1.20.6",
+                        "1.20.6-rc1",
+                        "1.21",
+                        "1.21-pre1",
+                        "1.21-pre2",
+                        "1.21-pre3",
+                        "1.21-pre4",
+                        "1.21-rc1",
+                        "1.21.1",
+                        "1.21.1-rc1",
+                        "1.21.10",
+                        "1.21.10-rc1",
+                        "1.21.11",
+                        "1.21.11-pre1",
+                        "1.21.11-pre2",
+                        "1.21.11-pre3",
+                        "1.21.11-pre4",
+                        "1.21.11-pre5",
+                        "1.21.11-rc1",
+                        "1.21.11-rc2",
+                        "1.21.11-rc3",
+                        "1.21.2",
+                        "1.21.2-pre1",
+                        "1.21.2-pre2",
+                        "1.21.2-pre3",
+                        "1.21.2-pre4",
+                        "1.21.2-pre5",
+                        "1.21.2-rc1",
+                        "1.21.2-rc2",
+                        "1.21.3",
+                        "1.21.4",
+                        "1.21.4-pre1",
+                        "1.21.4-pre2",
+                        "1.21.4-pre3",
+                        "1.21.4-rc1",
+                        "1.21.4-rc2",
+                        "1.21.4-rc3",
+                        "1.21.5",
+                        "1.21.5-pre1",
+                        "1.21.5-pre2",
+                        "1.21.5-pre3",
+                        "1.21.5-rc1",
+                        "1.21.5-rc2",
+                        "1.21.6",
+                        "1.21.6-pre1",
+                        "1.21.6-pre2",
+                        "1.21.6-pre3",
+                        "1.21.6-pre4",
+                        "1.21.6-rc1",
+                        "1.21.7",
+                        "1.21.7-rc1",
+                        "1.21.7-rc2",
+                        "1.21.8",
+                        "1.21.8-rc1",
+                        "1.21.9",
+                        "1.21.9-pre1",
+                        "1.21.9-pre2",
+                        "1.21.9-pre3",
+                        "1.21.9-pre4",
+                        "1.21.9-rc1",
+                        "1.3",
+                        "1.3.1",
+                        "1.3.2",
+                        "1.4",
+                        "1.4.1",
+                        "1.4.2",
+                        "1.4.3",
+                        "1.4.4",
+                        "1.4.5",
+                        "1.4.6",
+                        "1.4.7",
+                        "1.5",
+                        "1.5.1",
+                        "1.5.2",
+                        "1.6",
+                        "1.6.1",
+                        "1.6.2",
+                        "1.6.3",
+                        "1.6.4",
+                        "1.7",
+                        "1.7.1",
+                        "1.7.10",
+                        "1.7.10-pre1",
+                        "1.7.10-pre2",
+                        "1.7.10-pre3",
+                        "1.7.10-pre4",
+                        "1.7.2",
+                        "1.7.3",
+                        "1.7.4",
+                        "1.7.5",
+                        "1.7.6",
+                        "1.7.6-pre1",
+                        "1.7.6-pre2",
+                        "1.7.7",
+                        "1.7.8",
+                        "1.7.9",
+                        "1.8",
+                        "1.8-pre1",
+                        "1.8-pre2",
+                        "1.8-pre3",
+                        "1.8.1",
+                        "1.8.1-pre1",
+                        "1.8.1-pre2",
+                        "1.8.1-pre3",
+                        "1.8.1-pre4",
+                        "1.8.1-pre5",
+                        "1.8.2",
+                        "1.8.2-pre1",
+                        "1.8.2-pre2",
+                        "1.8.2-pre3",
+                        "1.8.2-pre4",
+                        "1.8.2-pre5",
+                        "1.8.2-pre6",
+                        "1.8.2-pre7",
+                        "1.8.3",
+                        "1.8.4",
+                        "1.8.5",
+                        "1.8.6",
+                        "1.8.7",
+                        "1.8.8",
+                        "1.8.9",
+                        "1.9",
+                        "1.9-pre1",
+                        "1.9-pre2",
+                        "1.9-pre3",
+                        "1.9-pre4",
+                        "1.9.1",
+                        "1.9.1-pre1",
+                        "1.9.1-pre2",
+                        "1.9.1-pre3",
+                        "1.9.2",
+                        "1.9.3",
+                        "1.9.3-pre1",
+                        "1.9.3-pre2",
+                        "1.9.3-pre3",
+                        "1.9.4",
+                        "1.RV-Pre1",
+                        "13w16a",
+                        "13w16b",
+                        "13w17a",
+                        "13w18a",
+                        "13w18b",
+                        "13w18c",
+                        "13w19a",
+                        "13w21a",
+                        "13w21b",
+                        "13w22a",
+                        "13w23a",
+                        "13w23b",
+                        "13w24a",
+                        "13w24b",
+                        "13w25a",
+                        "13w25b",
+                        "13w25c",
+                        "13w26a",
+                        "13w36a",
+                        "13w36b",
+                        "13w37a",
+                        "13w37b",
+                        "13w38a",
+                        "13w38b",
+                        "13w38c",
+                        "13w39a",
+                        "13w39b",
+                        "13w41a",
+                        "13w41b",
+                        "13w42a",
+                        "13w42b",
+                        "13w43a",
+                        "13w47a",
+                        "13w47b",
+                        "13w47c",
+                        "13w47d",
+                        "13w47e",
+                        "13w48a",
+                        "13w48b",
+                        "13w49a",
+                        "14w02a",
+                        "14w02b",
+                        "14w02c",
+                        "14w03a",
+                        "14w03b",
+                        "14w04a",
+                        "14w04b",
+                        "14w05a",
+                        "14w05b",
+                        "14w06a",
+                        "14w06b",
+                        "14w07a",
+                        "14w08a",
+                        "14w10a",
+                        "14w10b",
+                        "14w10c",
+                        "14w11a",
+                        "14w11b",
+                        "14w17a",
+                        "14w18a",
+                        "14w18b",
+                        "14w19a",
+                        "14w20a",
+                        "14w20b",
+                        "14w21a",
+                        "14w21b",
+                        "14w25a",
+                        "14w25b",
+                        "14w26a",
+                        "14w26b",
+                        "14w26c",
+                        "14w27a",
+                        "14w27b",
+                        "14w28a",
+                        "14w28b",
+                        "14w29a",
+                        "14w29b",
+                        "14w30a",
+                        "14w30b",
+                        "14w30c",
+                        "14w31a",
+                        "14w32a",
+                        "14w32b",
+                        "14w32c",
+                        "14w32d",
+                        "14w33a",
+                        "14w33b",
+                        "14w33c",
+                        "14w34a",
+                        "14w34b",
+                        "14w34c",
+                        "14w34d",
+                        "15w14a",
+                        "15w31a",
+                        "15w31b",
+                        "15w31c",
+                        "15w32a",
+                        "15w32b",
+                        "15w32c",
+                        "15w33a",
+                        "15w33b",
+                        "15w33c",
+                        "15w34a",
+                        "15w34b",
+                        "15w34c",
+                        "15w34d",
+                        "15w35a",
+                        "15w35b",
+                        "15w35c",
+                        "15w35d",
+                        "15w35e",
+                        "15w36a",
+                        "15w36b",
+                        "15w36c",
+                        "15w36d",
+                        "15w37a",
+                        "15w38a",
+                        "15w38b",
+                        "15w39a",
+                        "15w39b",
+                        "15w39c",
+                        "15w40a",
+                        "15w40b",
+                        "15w41a",
+                        "15w41b",
+                        "15w42a",
+                        "15w43a",
+                        "15w43b",
+                        "15w43c",
+                        "15w44a",
+                        "15w44b",
+                        "15w45a",
+                        "15w46a",
+                        "15w47a",
+                        "15w47b",
+                        "15w47c",
+                        "15w49a",
+                        "15w49b",
+                        "15w50a",
+                        "15w51a",
+                        "15w51b",
+                        "16w02a",
+                        "16w03a",
+                        "16w04a",
+                        "16w05a",
+                        "16w05b",
+                        "16w06a",
+                        "16w07a",
+                        "16w07b",
+                        "16w14a",
+                        "16w15a",
+                        "16w15b",
+                        "16w20a",
+                        "16w21a",
+                        "16w21b",
+                        "16w32a",
+                        "16w32b",
+                        "16w33a",
+                        "16w35a",
+                        "16w36a",
+                        "16w38a",
+                        "16w39a",
+                        "16w39b",
+                        "16w39c",
+                        "16w40a",
+                        "16w41a",
+                        "16w42a",
+                        "16w43a",
+                        "16w44a",
+                        "16w50a",
+                        "17w06a",
+                        "17w13a",
+                        "17w13b",
+                        "17w14a",
+                        "17w15a",
+                        "17w16a",
+                        "17w16b",
+                        "17w17a",
+                        "17w17b",
+                        "17w18a",
+                        "17w18b",
+                        "17w31a",
+                        "17w43a",
+                        "17w43b",
+                        "17w45a",
+                        "17w45b",
+                        "17w46a",
+                        "17w47a",
+                        "17w47b",
+                        "17w48a",
+                        "17w49a",
+                        "17w49b",
+                        "17w50a",
+                        "18w01a",
+                        "18w02a",
+                        "18w03a",
+                        "18w03b",
+                        "18w05a",
+                        "18w06a",
+                        "18w07a",
+                        "18w07b",
+                        "18w07c",
+                        "18w08a",
+                        "18w08b",
+                        "18w09a",
+                        "18w10a",
+                        "18w10b",
+                        "18w10c",
+                        "18w10d",
+                        "18w11a",
+                        "18w14a",
+                        "18w14b",
+                        "18w15a",
+                        "18w16a",
+                        "18w19a",
+                        "18w19b",
+                        "18w20a",
+                        "18w20b",
+                        "18w20c",
+                        "18w21a",
+                        "18w21b",
+                        "18w22a",
+                        "18w22b",
+                        "18w22c",
+                        "18w30a",
+                        "18w30b",
+                        "18w31a",
+                        "18w32a",
+                        "18w33a",
+                        "18w43a",
+                        "18w43b",
+                        "18w43c",
+                        "18w44a",
+                        "18w45a",
+                        "18w46a",
+                        "18w47a",
+                        "18w47b",
+                        "18w48a",
+                        "18w48b",
+                        "18w49a",
+                        "18w50a",
+                        "19w02a",
+                        "19w03a",
+                        "19w03b",
+                        "19w03c",
+                        "19w04a",
+                        "19w04b",
+                        "19w05a",
+                        "19w06a",
+                        "19w07a",
+                        "19w08a",
+                        "19w08b",
+                        "19w09a",
+                        "19w11a",
+                        "19w11b",
+                        "19w12a",
+                        "19w12b",
+                        "19w13a",
+                        "19w13b",
+                        "19w14a",
+                        "19w14b",
+                        "19w34a",
+                        "19w35a",
+                        "19w36a",
+                        "19w37a",
+                        "19w38a",
+                        "19w38b",
+                        "19w39a",
+                        "19w40a",
+                        "19w41a",
+                        "19w42a",
+                        "19w44a",
+                        "19w45a",
+                        "19w45b",
+                        "19w46a",
+                        "19w46b",
+                        "20w06a",
+                        "20w07a",
+                        "20w08a",
+                        "20w09a",
+                        "20w10a",
+                        "20w11a",
+                        "20w12a",
+                        "20w13a",
+                        "20w13b",
+                        "20w14a",
+                        "20w14infinite",
+                        "20w15a",
+                        "20w16a",
+                        "20w17a",
+                        "20w18a",
+                        "20w19a",
+                        "20w20a",
+                        "20w20b",
+                        "20w21a",
+                        "20w22a",
+                        "20w27a",
+                        "20w28a",
+                        "20w29a",
+                        "20w30a",
+                        "20w45a",
+                        "20w46a",
+                        "20w48a",
+                        "20w49a",
+                        "20w51a",
+                        "21w03a",
+                        "21w05a",
+                        "21w05b",
+                        "21w06a",
+                        "21w07a",
+                        "21w08a",
+                        "21w08b",
+                        "21w10a",
+                        "21w11a",
+                        "21w13a",
+                        "21w14a",
+                        "21w15a",
+                        "21w16a",
+                        "21w17a",
+                        "21w18a",
+                        "21w19a",
+                        "21w20a",
+                        "21w37a",
+                        "21w38a",
+                        "21w39a",
+                        "21w40a",
+                        "21w41a",
+                        "21w42a",
+                        "21w43a",
+                        "21w44a",
+                        "22w03a",
+                        "22w05a",
+                        "22w06a",
+                        "22w07a",
+                        "22w11a",
+                        "22w12a",
+                        "22w13a",
+                        "22w13oneblockatatime",
+                        "22w14a",
+                        "22w15a",
+                        "22w16a",
+                        "22w16b",
+                        "22w17a",
+                        "22w18a",
+                        "22w19a",
+                        "22w24a",
+                        "22w42a",
+                        "22w43a",
+                        "22w44a",
+                        "22w45a",
+                        "22w46a",
+                        "23w03a",
+                        "23w04a",
+                        "23w05a",
+                        "23w06a",
+                        "23w07a",
+                        "23w12a",
+                        "23w13a",
+                        "23w13a_or_b",
+                        "23w14a",
+                        "23w16a",
+                        "23w17a",
+                        "23w18a",
+                        "23w31a",
+                        "23w32a",
+                        "23w33a",
+                        "23w35a",
+                        "23w40a",
+                        "23w41a",
+                        "23w42a",
+                        "23w43a",
+                        "23w43b",
+                        "23w44a",
+                        "23w45a",
+                        "23w46a",
+                        "23w51a",
+                        "23w51b",
+                        "24w03a",
+                        "24w03b",
+                        "24w04a",
+                        "24w05a",
+                        "24w05b",
+                        "24w06a",
+                        "24w07a",
+                        "24w09a",
+                        "24w10a",
+                        "24w11a",
+                        "24w12a",
+                        "24w13a",
+                        "24w14a",
+                        "24w14potato",
+                        "24w18a",
+                        "24w19a",
+                        "24w19b",
+                        "24w20a",
+                        "24w21a",
+                        "24w21b",
+                        "24w33a",
+                        "24w34a",
+                        "24w35a",
+                        "24w36a",
+                        "24w37a",
+                        "24w38a",
+                        "24w39a",
+                        "24w40a",
+                        "24w44a",
+                        "24w45a",
+                        "24w46a",
+                        "25w02a",
+                        "25w03a",
+                        "25w04a",
+                        "25w05a",
+                        "25w06a",
+                        "25w07a",
+                        "25w08a",
+                        "25w09a",
+                        "25w09b",
+                        "25w10a",
+                        "25w14craftmine",
+                        "25w15a",
+                        "25w16a",
+                        "25w17a",
+                        "25w18a",
+                        "25w19a",
+                        "25w20a",
+                        "25w21a",
+                        "25w31a",
+                        "25w32a",
+                        "25w33a",
+                        "25w34a",
+                        "25w34b",
+                        "25w35a",
+                        "25w36a",
+                        "25w36b",
+                        "25w37a",
+                        "25w41a",
+                        "25w42a",
+                        "25w43a",
+                        "25w44a",
+                        "25w45a",
+                        "25w46a",
+                        "26.1",
+                        "26.1-pre-1",
+                        "26.1-pre-2",
+                        "26.1-pre-3",
+                        "26.1-rc-1",
+                        "26.1-rc-2",
+                        "26.1-rc-3",
+                        "26.1-snapshot-1",
+                        "26.1-snapshot-10",
+                        "26.1-snapshot-11",
+                        "26.1-snapshot-2",
+                        "26.1-snapshot-3",
+                        "26.1-snapshot-4",
+                        "26.1-snapshot-5",
+                        "26.1-snapshot-6",
+                        "26.1-snapshot-7",
+                        "26.1-snapshot-8",
+                        "26.1-snapshot-9",
+                        "26.1.1",
+                        "26.1.1-rc-1",
+                        "26.1.2",
+                        "26.1.2-rc-1",
+                        "26.2",
+                        "26.2-pre-1",
+                        "26.2-pre-2",
+                        "26.2-pre-3",
+                        "26.2-pre-4",
+                        "26.2-pre-5",
+                        "26.2-pre-6",
+                        "26.2-rc-1",
+                        "26.2-rc-2",
+                        "26.2-snapshot-1",
+                        "26.2-snapshot-2",
+                        "26.2-snapshot-3",
+                        "26.2-snapshot-4",
+                        "26.2-snapshot-5",
+                        "26.2-snapshot-6",
+                        "26.2-snapshot-7",
+                        "26.2-snapshot-8",
+                        "26.3",
+                        "26.3-pre-1",
+                        "26.3-pre-2",
+                        "26.3-pre-3",
+                        "26.3-rc-1",
+                        "26.3-rc-2",
+                        "26.3-rc-3",
+                        "26.3-snapshot-1",
+                        "26.3-snapshot-10",
+                        "26.3-snapshot-2",
+                        "26.3-snapshot-3",
+                        "26.3-snapshot-4",
+                        "26.3-snapshot-5",
+                        "26.3-snapshot-6",
+                        "26.3-snapshot-7",
+                        "26.3-snapshot-8",
+                        "26.3-snapshot-9",
+                        "26.4-snapshot-1",
+                        "26.4-snapshot-2",
+                        "26.4-snapshot-3",
+                        "26w14a",
+                        "3D-Shareware-v1.34",
+                        "a1.0.11",
+                        "a1.0.14",
+                        "a1.0.15",
+                        "a1.0.16",
+                        "a1.0.17_02",
+                        "a1.0.17_04",
+                        "a1.0.4",
+                        "a1.0.5_01",
+                        "a1.1.0",
+                        "a1.1.2",
+                        "a1.1.2_01",
+                        "a1.2.0",
+                        "a1.2.0_01",
+                        "a1.2.0_02",
+                        "a1.2.1",
+                        "a1.2.1_01",
+                        "a1.2.2a",
+                        "a1.2.2b",
+                        "a1.2.3",
+                        "a1.2.3_01",
+                        "a1.2.3_02",
+                        "a1.2.3_04",
+                        "a1.2.4_01",
+                        "a1.2.5",
+                        "a1.2.6",
+                        "b1.0",
+                        "b1.0.2",
+                        "b1.0_01",
+                        "b1.1_01",
+                        "b1.1_02",
+                        "b1.2",
+                        "b1.2_01",
+                        "b1.2_02",
+                        "b1.3_01",
+                        "b1.3b",
+                        "b1.4",
+                        "b1.4_01",
+                        "b1.5",
+                        "b1.5_01",
+                        "b1.6",
+                        "b1.6.1",
+                        "b1.6.2",
+                        "b1.6.3",
+                        "b1.6.4",
+                        "b1.6.5",
+                        "b1.6.6",
+                        "b1.7",
+                        "b1.7.2",
+                        "b1.7.3",
+                        "b1.8",
+                        "b1.8.1",
+                        "c0.0.11a",
+                        "c0.0.13a",
+                        "c0.0.13a_03",
+                        "c0.30_01c",
+                        "inf-20100618",
+                        "rd-132211",
+                        "rd-132328",
+                        "rd-160052",
+                        "rd-161348",
+                        "rd-20090515"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "java-agent",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/xAGJ6rQS/versions/dHmCqlFI/mod-loading-screen-1.0.5.jar",
+                    "id": "dHmCqlFI",
+                    "parent_id": "xAGJ6rQS",
+                    "hashes": {
+                        "sha512": "e8a5b086fd90a00250dee49bbf3642dce71016712a803d9d13f6c998555091c51317658badcb809d2b6cab30f72d96e268557f50aef73550581ef4917cdb1920",
+                        "sha1": "c378690f841fdeee182aea9704c0a077268b731d"
+                    },
+                    "required_dependencies": [],
+                    "size": 1288845,
+                    "date_published": "2025-02-25T20:23:02.589329Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "PAfdHfZOes7OxGDs",
+            "pakku_links": [
+                "1DyUOIGPHBfdqgg8",
+                "tXa32V3p1s0T1ST3"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "modmenu"
+            },
+            "name": {
+                "modrinth": "Mod Menu"
+            },
+            "id": {
+                "modrinth": "mOgUt4GM"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "modmenu-20.0.5.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/tYTaNv6M/modmenu-20.0.5.jar",
+                    "id": "tYTaNv6M",
+                    "parent_id": "mOgUt4GM",
+                    "hashes": {
+                        "sha512": "2b33d7977575428211a9ed9c9a26da68e862475d2e3ba6439758557cd9579c48672549a721b4978e953b5ab420cc1fc9de84642f71ef5e4bbd2d97b56fa72a5f",
+                        "sha1": "969992457c8ab4aeca8fa8a3bff5391c39cc277a"
+                    },
+                    "required_dependencies": [
+                        "eXts2L7r",
+                        "P7dR8mSH"
+                    ],
+                    "size": 858928,
+                    "date_published": "2026-12-10T06:55:36.032367Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "3FnVhx11AqykFvrO",
+            "pakku_links": [
+                "uJZXvGgNmk7r8uRF",
+                "PAfdHfZOes7OxGDs"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "modlistmemory"
+            },
+            "name": {
+                "modrinth": "ModListMemory"
+            },
+            "id": {
+                "modrinth": "qap5C41G"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "modlistmemory-fabric-1.103.1+26.2.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/qap5C41G/versions/rgLDFLzv/modlistmemory-fabric-1.103.1+26.2.jar",
+                    "id": "rgLDFLzv",
+                    "parent_id": "qap5C41G",
+                    "hashes": {
+                        "sha512": "fca25c65c9b3a9cccf4b3cd73fa80fc7e046cf85387ab49ed89ef6bfaaeaba6e354b81e26b677a000026139cdbc12d90e026b7d608896f0e7422631f2588e490",
+                        "sha1": "b0ecfb834b0a9868318ad607a1c8aad08d926d0b"
+                    },
+                    "required_dependencies": [
+                        "9s6osm5g",
+                        "mOgUt4GM"
+                    ],
+                    "size": 57280,
+                    "date_published": "2026-12-14T12:59:51.186335Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "ISy31KkXuQR0fveo",
+            "pakku_links": [
+                "tXa32V3p1s0T1ST3"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "mouse-tweaks"
+            },
+            "name": {
+                "modrinth": "Mouse Tweaks"
+            },
+            "id": {
+                "modrinth": "aC3cM3Vq"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "MouseTweaks-fabric-mc26.2-2.31.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/jOiTBIaB/MouseTweaks-fabric-mc26.2-2.31.jar",
+                    "id": "jOiTBIaB",
+                    "parent_id": "aC3cM3Vq",
+                    "hashes": {
+                        "sha512": "bc77723465dc4aef7a3a8fa2fea3641df1e6ba7cc8a2d86cd2659ef65ca661f6a763d3997fdaed1f8ff6c78a4c6061f8074160ca3162a29021735779a6c55e46",
+                        "sha1": "ad5b7e4ad6dc734152d41f05902b65aedb448d64"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 75872,
+                    "date_published": "2026-06-16T18:58:14.228408Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "JxR7XqYvYzHoiohH",
+            "pakku_links": [
+                "tXa32V3p1s0T1ST3"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "obe"
+            },
+            "name": {
+                "modrinth": "Optimized Block Entities [OBE]"
+            },
+            "id": {
+                "modrinth": "AtOSAunf"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "obe+26.2-1.3.2.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/AtOSAunf/versions/vSWQspQu/obe+26.2-1.3.2.jar",
+                    "id": "vSWQspQu",
+                    "parent_id": "AtOSAunf",
+                    "hashes": {
+                        "sha512": "c7b55539310ab45f32db128d1401fed9b14bc0de802f37a100ba56f93940172f6e4da0cedcbc63a883804cf9b94ebe7c0080c8a06ba24f424c757af1c8bcce12",
+                        "sha1": "463ef40e963d30d3ccc8a62e35588e4a1a3c6acb"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 264403,
+                    "date_published": "2026-12-19T12:25:34.015548Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "0lbg0Bds2BZQQqw1",
+            "pakku_links": [
+                "tXa32V3p1s0T1ST3"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "packed-packs"
+            },
+            "name": {
+                "modrinth": "Packed Packs"
+            },
+            "id": {
+                "modrinth": "8Pq6Exn2"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "packed_packs-fabric-2.5.0+26.2.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/8Pq6Exn2/versions/FUorv1ot/packed_packs-fabric-2.5.0+26.2.jar",
+                    "id": "FUorv1ot",
+                    "parent_id": "8Pq6Exn2",
+                    "hashes": {
+                        "sha512": "aec848838d4c99e8dc7ea6b6886f36849a6ad1d0e75dd7dd7add7556cad3f4c92ee07cbd176789b8461d34e7e7d1012b0df8a0f3a5ef448846e4a5048d0f2f3d",
+                        "sha1": "bd0c860893e2fc058be7562b7e5b7ae57ee8dec1"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 1016099,
+                    "date_published": "2026-12-06T19:54:18.226003Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "XJPsSaZP6Cmv7SD9",
+            "pakku_links": [
+                "538Hur49P5eD1vaF",
+                "tXa32V3p1s0T1ST3",
+                "DYo2oN1GI2a0zXVT"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "particle-core"
+            },
+            "name": {
+                "modrinth": "Particle Core"
+            },
+            "id": {
+                "modrinth": "RSeLon5O"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "particle_core-0.3.3+fix1+26.2.jar",
+                    "mc_versions": [
+                        "26.2",
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/RSeLon5O/versions/NPLw1nMG/particle_core-0.3.3+fix1+26.2.jar",
+                    "id": "NPLw1nMG",
+                    "parent_id": "RSeLon5O",
+                    "hashes": {
+                        "sha512": "7818227221913c2be92f7ef2882abfa85629e126fdd86c5715772df27334c1774aa30a87e88cd373d7d65cebdde2576592b10767ac62fcb5de2cf54d41a8bca5",
+                        "sha1": "1e04e1a40ea29c704c5ce008a8e737938a53a7f5"
+                    },
+                    "required_dependencies": [
+                        "Ha28R6CL",
+                        "P7dR8mSH",
+                        "hYykXjDp"
+                    ],
+                    "size": 141191,
+                    "date_published": "2026-10-10T14:39:38.082322Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "pHwoAKRUtXaW6V95",
+            "pakku_links": [
+                "tXa32V3p1s0T1ST3"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "picture-mode"
+            },
+            "name": {
+                "modrinth": "Picture Mode"
+            },
+            "id": {
+                "modrinth": "kFU5UCQz"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "picturemode-fabric-1.1.9+26.2.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/kFU5UCQz/versions/DafWAygH/picturemode-fabric-1.1.9+26.2.jar",
+                    "id": "DafWAygH",
+                    "parent_id": "kFU5UCQz",
+                    "hashes": {
+                        "sha512": "f6f633c4a7cb58872c80dc9252402adb80a2360f7cdc4ecde9511eb2474640cd644ad1cec6e25aa21da05c402743549d3acaeeaaad0b6f101cc03f175427bd4b",
+                        "sha1": "c92b021c0ca6ae9057ce1ba2ce058347baa3f1ca"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 179845,
+                    "date_published": "2026-12-08T18:11:31.454785Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "xZrB5QRhJa4HtaCL",
+            "pakku_links": [
+                "tXa32V3p1s0T1ST3"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "radial"
+            },
+            "name": {
+                "modrinth": "Radial"
+            },
+            "id": {
+                "modrinth": "g52fu7eA"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "radial-3.3.0+26.2.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/g52fu7eA/versions/nVbaB8XL/radial-3.3.0+26.2.jar",
+                    "id": "nVbaB8XL",
+                    "parent_id": "g52fu7eA",
+                    "hashes": {
+                        "sha512": "4be962d631773077e23334c97884420f586de2287ba630639727c46876d0ce2fabe88da9a358c774a369d48b73ab9eb4e875d4f17058f717f098f275fcdde91c",
+                        "sha1": "08af4b805bd1527d8fb932be2e3813ed76c85bb5"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 794281,
+                    "date_published": "2026-12-07T10:38:12.706722Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "UlxE5hMyNMFo4drr",
+            "pakku_links": [
+                "oBCe0jOGN8SI0TTP"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "reeses-sodium-options"
+            },
+            "name": {
+                "modrinth": "Reese's Sodium Options"
+            },
+            "id": {
+                "modrinth": "Bh37bMuy"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "reeses-sodium-options-fabric-2.2.4+mc26.2.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/nnz8j4Hu/reeses-sodium-options-fabric-2.2.4+mc26.2.jar",
+                    "id": "nnz8j4Hu",
+                    "parent_id": "Bh37bMuy",
+                    "hashes": {
+                        "sha512": "d0d313f1db8f792b3b097dcbce095669c2a638e8995f2ba3dfdc5e517afcbc24de5e4d6c24dd77b3f44558490e7a6b408fa7661a8be52113327a4a560f984edc",
+                        "sha1": "2afa030032453550d89ccdf1f235f85c0166568d"
+                    },
+                    "required_dependencies": [
+                        "AANobbMI"
+                    ],
+                    "size": 257483,
+                    "date_published": "2026-09-16T00:55:35.141435Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "S2ayY6owz3IcOkDY",
+            "pakku_links": [
+                "tXa32V3p1s0T1ST3"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "renice-shot"
+            },
+            "name": {
+                "modrinth": "Renice Shot"
+            },
+            "id": {
+                "modrinth": "ZDCwiIc3"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "renice-shot-1.2.1+mc26.2.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/ZDCwiIc3/versions/roOTvshj/renice-shot-1.2.1+mc26.2.jar",
+                    "id": "roOTvshj",
+                    "parent_id": "ZDCwiIc3",
+                    "hashes": {
+                        "sha512": "17b28765fa2e32b9b742208cbfb1dffeada014f96e8c85808b4bc45561e6ba68b9ecb8f35ef6621c0bdcaa26bfe0adf3a84a6704b9f82a9967fb1d4229b3da64",
+                        "sha1": "19daa73d9aab0d032eebe0ecaa5b4d684eea0882"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 51788,
+                    "date_published": "2026-09-30T23:08:54.306733Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "oohAWie1hVqXPTKj",
+            "pakku_links": [
+                "tXa32V3p1s0T1ST3",
+                "WE9EpES8aDQ5SRUy",
+                "uJZXvGgNmk7r8uRF"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "rei"
+            },
+            "name": {
+                "modrinth": "Roughly Enough Items (REI)"
+            },
+            "id": {
+                "modrinth": "nfn13YXA"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "RoughlyEnoughItems-26.2.820.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/nfn13YXA/versions/4o0NSIMj/RoughlyEnoughItems-26.2.820.jar",
+                    "id": "4o0NSIMj",
+                    "parent_id": "nfn13YXA",
+                    "hashes": {
+                        "sha512": "4691c4a95fc949919bd80bd568e7b8e5fa67e1bd434584d4789e255157bda20e16862e905a26ab6d68f07bafcaa85aef26c7be09b3b9c25aca96affafdf3277d",
+                        "sha1": "a57f1180a72e5f5541ad3cf63a799e95140882e6"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH",
+                        "lhGA9TYQ",
+                        "9s6osm5g"
+                    ],
+                    "size": 2419949,
+                    "date_published": "2026-06-18T09:37:54.945Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "ptMo1DVhdIV70ZMf",
+            "pakku_links": [
+                "2ZkrEmZZOpYMsm4Y",
+                "tXa32V3p1s0T1ST3",
+                "l8I1dyrXL2XkUGbl"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "schematicpreview"
+            },
+            "name": {
+                "modrinth": "SchematicPreview"
+            },
+            "id": {
+                "modrinth": "OC1Ud2T4"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "schematicpreview-0.0.17+26.2.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/OC1Ud2T4/versions/ZtNv1tgJ/schematicpreview-0.0.17+26.2.jar",
+                    "id": "ZtNv1tgJ",
+                    "parent_id": "OC1Ud2T4",
+                    "hashes": {
+                        "sha512": "07e2f510518288f04b2fd62a6f4f4a9be21496a4ad4222a71669c73e2d146006b0d77493c3680ecc3eaf7f6fa2b3cf98b433cc43bc7b1dc8ecde6ea582a2cbd4",
+                        "sha1": "5790371ac66f7afbfc2c5c5c1538aa3d8c3fde39"
+                    },
+                    "required_dependencies": [
+                        "bEpr0Arc",
+                        "P7dR8mSH",
+                        "GcWjdA9I"
+                    ],
+                    "size": 107585,
+                    "date_published": "2026-08-21T20:06:42.894437Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "TdCeqKqN6W4XHuoU",
+            "type": "MOD",
+            "side": "SERVER",
+            "slug": {
+                "modrinth": "simple-datapacks"
+            },
+            "name": {
+                "modrinth": "Simple Datapacks"
+            },
+            "id": {
+                "modrinth": "Re6xQ62Z"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "simple-datapacks-2.9.1-fabric+26.1.jar",
+                    "mc_versions": [
+                        "26.1",
+                        "26.1.1",
+                        "26.1.1-rc-1",
+                        "26.1.2",
+                        "26.1.2-rc-1",
+                        "26.2",
+                        "26.2-pre-1",
+                        "26.2-pre-2",
+                        "26.2-pre-3",
+                        "26.2-pre-4",
+                        "26.2-pre-5",
+                        "26.2-pre-6",
+                        "26.2-rc-1",
+                        "26.2-rc-2",
+                        "26.2-snapshot-1",
+                        "26.2-snapshot-2",
+                        "26.2-snapshot-3",
+                        "26.2-snapshot-4",
+                        "26.2-snapshot-5",
+                        "26.2-snapshot-6",
+                        "26.2-snapshot-7",
+                        "26.2-snapshot-8",
+                        "26.3",
+                        "26.3-pre-1",
+                        "26.3-pre-2",
+                        "26.3-pre-3",
+                        "26.3-rc-1",
+                        "26.3-rc-2",
+                        "26.3-rc-3",
+                        "26.3-snapshot-1",
+                        "26.3-snapshot-10",
+                        "26.3-snapshot-2",
+                        "26.3-snapshot-3",
+                        "26.3-snapshot-4",
+                        "26.3-snapshot-5",
+                        "26.3-snapshot-6",
+                        "26.3-snapshot-7",
+                        "26.3-snapshot-8",
+                        "26.3-snapshot-9",
+                        "26w14a"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/Re6xQ62Z/versions/kqa5n2o9/simple-datapacks-2.9.1-fabric+26.1.jar",
+                    "id": "kqa5n2o9",
+                    "parent_id": "Re6xQ62Z",
+                    "hashes": {
+                        "sha512": "f65f05ceb0b3c1ee6b41a014a9bc69b577e2efa53cf665786c3f17fc3cd32c4d7bf2d4fe3fe674a8a0bb8be06271d368e21905a43283bb1381bc595388b3040a",
+                        "sha1": "8d61bc6ca0b2a0f15b89773be610eae10f15f352"
+                    },
+                    "required_dependencies": [],
+                    "size": 27395,
+                    "date_published": "2026-09-25T13:23:20.463192Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "eFUFpja3Vabuia4q",
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "simple-image-renderer"
+            },
+            "name": {
+                "modrinth": "Simple Image Renderer"
+            },
+            "id": {
+                "modrinth": "kp31625Q"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "simple-image-renderer-1.2.1+26.2.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/kp31625Q/versions/2me45g41/simple-image-renderer-1.2.1+26.2.jar",
+                    "id": "2me45g41",
+                    "parent_id": "kp31625Q",
+                    "hashes": {
+                        "sha512": "88ed5d8eea6358cc529d31ad666f0ee36842136d7fe4b0f6f1bc46bc447a1353264c0de2c3d1f0865ca56e49b110b4ed3eca499268c9499fbc543d6b078a3fc6",
+                        "sha1": "6cc12f686ab117efe9e5abcbc2d34214be712f11"
+                    },
+                    "required_dependencies": [],
+                    "size": 121876,
+                    "date_published": "2026-08-26T21:14:54.308844Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "CBITk8fxsPqIvnMm",
+            "pakku_links": [
+                "rJkoIRn0yR4OHJAK"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "simple-menu"
+            },
+            "name": {
+                "modrinth": "Simple Menu"
+            },
+            "id": {
+                "modrinth": "6pdhya1q"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "simplemenu-26.2.0-2.4.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "forge",
+                        "neoforge",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/6pdhya1q/versions/zynLteU6/simplemenu-26.2.0-2.4.jar",
+                    "id": "zynLteU6",
+                    "parent_id": "6pdhya1q",
+                    "hashes": {
+                        "sha512": "35d7fa4a82d3329a9f7bd728041d80916c9c54d6dee557955a7b884a613ebf354bc02ee33b1fd1154404cb9298a416456fa6b343620b8ee0926465fbe7d230ff",
+                        "sha1": "97f6f23233189b01629ce7788745c996da5bd4d2"
+                    },
+                    "required_dependencies": [
+                        "e0M1UDsY"
+                    ],
+                    "size": 84601,
+                    "date_published": "2026-10-17T14:03:07.659078Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "oBCe0jOGN8SI0TTP",
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "sodium"
+            },
+            "name": {
+                "modrinth": "Sodium"
+            },
+            "id": {
+                "modrinth": "AANobbMI"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "sodium-fabric-0.9.2+mc26.2.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/xJZxADzI/sodium-fabric-0.9.2+mc26.2.jar",
+                    "id": "xJZxADzI",
+                    "parent_id": "AANobbMI",
+                    "hashes": {
+                        "sha512": "9b7a7aade8824543ce2a804fddfd04e37f57d1f91c00574e7dc87e554eb1835d888313ee6f715a7599bd729840cf01fd74e02aeae87b4e5a3c10c34a016e407c",
+                        "sha1": "62a70961a5b3e06938e06ab5f2dc4c5a51cf3323"
+                    },
+                    "required_dependencies": [],
+                    "size": 1885572,
+                    "date_published": "2026-09-11T18:08:28.513893Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "kyA4vP0fhgiPKQJA",
+            "pakku_links": [
+                "oBCe0jOGN8SI0TTP"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "sodium-extra"
+            },
+            "name": {
+                "modrinth": "Sodium Extra"
+            },
+            "id": {
+                "modrinth": "PtjYWJkn"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "sodium-extra-fabric-0.9.4+mc26.2.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/kGXOsmfx/sodium-extra-fabric-0.9.4+mc26.2.jar",
+                    "id": "kGXOsmfx",
+                    "parent_id": "PtjYWJkn",
+                    "hashes": {
+                        "sha512": "7d45a24acc950e57efe5ff59b12d3ab3245733712120e4457b048f71ee856e5cb0d1169bb4bcc02e63000b8e1818b8ce040291a61c23ae7c23f0be2d5810dae7",
+                        "sha1": "e1a6d6af9081898d79eae0921098f8da2fc4f14a"
+                    },
+                    "required_dependencies": [
+                        "AANobbMI"
+                    ],
+                    "size": 484469,
+                    "date_published": "2026-09-16T02:22:22.518627Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "05ZK7PQDQsskMQvz",
+            "pakku_links": [
+                "oBCe0jOGN8SI0TTP"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "sodium-shadowy-path-blocks"
+            },
+            "name": {
+                "modrinth": "Sodium Shadowy Path Blocks (SSPB)"
+            },
+            "id": {
+                "modrinth": "EIa1eiMm"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "sodium-shadowy-path-blocks-fabric-7.0.1.jar",
+                    "mc_versions": [
+                        "26.2",
+                        "26.1.2",
+                        "26.1.1",
+                        "26.1"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/EIa1eiMm/versions/RuObFGbA/sodium-shadowy-path-blocks-fabric-7.0.1.jar",
+                    "id": "RuObFGbA",
+                    "parent_id": "EIa1eiMm",
+                    "hashes": {
+                        "sha512": "613d3f18fcbeb1ca37daa98c1f1afe0d8a72eb73d3211e5d02280a138d7c6d24188d3a3e4716b3b8fdd78b12a8824799add0b2d5fc449f54bfda77a256defa77",
+                        "sha1": "cc4db7119694bf7cf05b278c621dec0efa42d290"
+                    },
+                    "required_dependencies": [
+                        "AANobbMI"
+                    ],
+                    "size": 72359,
+                    "date_published": "2026-12-13T05:33:54.556995Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "1DyUOIGPHBfdqgg8",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "placeholder-api"
+            },
+            "name": {
+                "modrinth": "Text Placeholder API"
+            },
+            "id": {
+                "modrinth": "eXts2L7r"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "placeholder-api-3.1.0-beta.1+26.2.jar",
+                    "mc_versions": [
+                        "26.2",
+                        "26.2-pre-1"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/eXts2L7r/versions/NDqH16LT/placeholder-api-3.1.0-beta.1+26.2.jar",
+                    "id": "NDqH16LT",
+                    "parent_id": "eXts2L7r",
+                    "hashes": {
+                        "sha512": "07b6fc802559d54ec6577f6e2788926ef391d755206c2bfb0528280977885cae4bc0c517d8a53eb6f34092015ebe6c41210627d255aa6504662daefa8fb76397",
+                        "sha1": "99b57ccc1d4323c4ef71887828dac25ce4ce2103"
+                    },
+                    "required_dependencies": [],
+                    "size": 254973,
+                    "date_published": "2026-05-27T20:57:38.795530Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "g0NNhajghsXGFCXO",
+            "pakku_links": [
+                "538Hur49P5eD1vaF",
+                "tXa32V3p1s0T1ST3"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "too-many-shortcuts"
+            },
+            "name": {
+                "modrinth": "Too Many Shortcuts"
+            },
+            "id": {
+                "modrinth": "LH6juGaI"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "too-many-shortcuts-0.0.22.jar",
+                    "mc_versions": [
+                        "26.1",
+                        "26.1.1",
+                        "26.1.2",
+                        "26.2",
+                        "26.3",
+                        "26.4"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://cdn.modrinth.com/data/LH6juGaI/versions/hXjvIJzw/too-many-shortcuts-0.0.22.jar",
+                    "id": "hXjvIJzw",
+                    "parent_id": "LH6juGaI",
+                    "hashes": {
+                        "sha512": "21f29b56f97da80e8ac23e98293b4ff6a8ae3807e8fc2748b35e6359eb55fe00fa049e6d38b92dc157cdff8579a7c4c32180a9d11fae7ba58dbf1f0344d6dc9d",
+                        "sha1": "59b17ce0721ddf27c47d49b517f7016247a71d6a"
+                    },
+                    "required_dependencies": [
+                        "Ha28R6CL",
+                        "P7dR8mSH"
+                    ],
+                    "size": 239797,
+                    "date_published": "2026-12-13T18:13:48.064677Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "Pg8Yz8z8BHLx7LdO",
+            "pakku_links": [
+                "l8I1dyrXL2XkUGbl"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "tweakeroo"
+            },
+            "name": {
+                "modrinth": "Tweakeroo"
+            },
+            "id": {
+                "modrinth": "t5wuYk45"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "tweakeroo-fabric-26.2-0.29.6.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/t5wuYk45/versions/BHkDij3z/tweakeroo-fabric-26.2-0.29.6.jar",
+                    "id": "BHkDij3z",
+                    "parent_id": "t5wuYk45",
+                    "hashes": {
+                        "sha512": "b95465ddec06686224b0c4b61e6d7fdcc95ab1f0f551b7cb9892cded7ffed74f618ebe3a90f6cf4f0ab3b9dd920dbfb5c878094c946aa2251ad547a93217c7b0",
+                        "sha1": "6893bf78bcf99ae6cfceccb581d1ff88d2a8df4a"
+                    },
+                    "required_dependencies": [
+                        "GcWjdA9I"
+                    ],
+                    "size": 712236,
+                    "date_published": "2026-11-30T23:33:54.278225Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "yaOkCpUzXJL0UdP7",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "worldedit"
+            },
+            "name": {
+                "modrinth": "WorldEdit"
+            },
+            "id": {
+                "modrinth": "1u6JkXh5"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "worldedit-mod-7.4.5.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/1u6JkXh5/versions/6YnCYPwc/worldedit-mod-7.4.5.jar",
+                    "id": "6YnCYPwc",
+                    "parent_id": "1u6JkXh5",
+                    "hashes": {
+                        "sha512": "611ff7cc00d78c63a284ef26b6fbc806af295c469375e5e71e4d7e993aa6ea3fa90945e46511c99b6157a01ed5c3868a2a6419b47a38114cc1e67b32c20f7ca3",
+                        "sha1": "7d909b53f5fb76756bca1db08113151304cc173a"
+                    },
+                    "required_dependencies": [],
+                    "size": 5154613,
+                    "date_published": "2026-08-09T07:17:29.953036Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "wHRz4po9x50PfAV0",
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "worldedit-cui"
+            },
+            "name": {
+                "modrinth": "WorldEdit CUI"
+            },
+            "id": {
+                "modrinth": "NSLJJooQ"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "WorldEditCUI-26.2+03.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/NSLJJooQ/versions/4mgnmSBN/WorldEditCUI-26.2+03.jar",
+                    "id": "4mgnmSBN",
+                    "parent_id": "NSLJJooQ",
+                    "hashes": {
+                        "sha512": "6bab00aa46e4a1715ad1ae54a65d8cc7991cd1b00a8128e86441ccbb9bb072484d5b8f033fff903bbed6784eb8bbdb1fcf8e0e0461f3dfe120f7589fa5c3606b",
+                        "sha1": "5241b1bd0338b2b2ac5ac78f99010ba9a40f1b0a"
+                    },
+                    "required_dependencies": [],
+                    "size": 699153,
+                    "date_published": "2026-09-26T06:20:28.559942Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "0Ot2WebUDGn7pief",
+            "pakku_links": [
+                "tXa32V3p1s0T1ST3"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "xaeros-minimap"
+            },
+            "name": {
+                "modrinth": "Xaero's Minimap"
+            },
+            "id": {
+                "modrinth": "1bokaNcj"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "xaerominimap-fabric-26.2-26.6.3.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/Tumn1en6/xaerominimap-fabric-26.2-26.6.3.jar",
+                    "id": "Tumn1en6",
+                    "parent_id": "1bokaNcj",
+                    "hashes": {
+                        "sha512": "43221e060af85b8ff39ac56a9f0426c97c90457370beee1a8b795e7edb6a7712391dd277e2f1c5324d16954309c1618b4922565164ee6327381b7dcc7ef8010d",
+                        "sha1": "c8d34aaeacc1092fa32c8b192e7e09884878b122"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 2225165,
+                    "date_published": "2026-12-08T10:19:41.586398Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "UvBqlkNIWwjs84Pz",
+            "pakku_links": [
+                "tXa32V3p1s0T1ST3"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "xaeros-world-map"
+            },
+            "name": {
+                "modrinth": "Xaero's World Map"
+            },
+            "id": {
+                "modrinth": "NcUtCpym"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "xaeroworldmap-fabric-26.2-1.47.3.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/o0qOn8Bp/xaeroworldmap-fabric-26.2-1.47.3.jar",
+                    "id": "o0qOn8Bp",
+                    "parent_id": "NcUtCpym",
+                    "hashes": {
+                        "sha512": "95f2559ef7ae94af0d2cf3a1f5e4e01024d53f13b993b1e7d24ca4867e55f7d874edd69229c01c3bbd6d4a83deb89f477e6fc752457c5bb825c35262f8dc39a8",
+                        "sha1": "1e89e42b7d6e416b500bc4269cccf31496040d2b"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 1484670,
+                    "date_published": "2026-12-08T10:16:58.924173Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "KD9gkma5l7rl6CCt",
+            "pakku_links": [
+                "tXa32V3p1s0T1ST3",
+                "UvBqlkNIWwjs84Pz",
+                "0Ot2WebUDGn7pief"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "xaeroplus"
+            },
+            "name": {
+                "modrinth": "XaeroPlus"
+            },
+            "id": {
+                "modrinth": "EnPUzSTg"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "XaeroPlus-2.37.4+fabric-26.2-WM1.47.3-MM26.6.3.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/EnPUzSTg/versions/nkpXZdLc/XaeroPlus-2.37.4+fabric-26.2-WM1.47.3-MM26.6.3.jar",
+                    "id": "nkpXZdLc",
+                    "parent_id": "EnPUzSTg",
+                    "hashes": {
+                        "sha512": "aa9944958dc35c18258b5e6a7527ff9353b3cd432fbbce11d578fe942e7b2ff607ab91f48ea475b430f6de9acbae2fa5379dbabf423a8e32f81426ba84817f27",
+                        "sha1": "b021c8bdddfeecae6b016d48ecc00bf44c70a6cb"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH",
+                        "NcUtCpym",
+                        "1bokaNcj"
+                    ],
+                    "size": 8349251,
+                    "date_published": "2026-12-14T22:43:22.312886Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "az8NyXl9Un8gRABT",
+            "pakku_links": [
+                "tXa32V3p1s0T1ST3"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "yacl"
+            },
+            "name": {
+                "modrinth": "YetAnotherConfigLib (YACL)"
+            },
+            "id": {
+                "modrinth": "1eAoo2KR"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "yet_another_config_lib_v3-3.9.12+26.2-fabric.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/xfGPVxlw/yet_another_config_lib_v3-3.9.12+26.2-fabric.jar",
+                    "id": "xfGPVxlw",
+                    "parent_id": "1eAoo2KR",
+                    "hashes": {
+                        "sha512": "9c6681d945cd64d6f6c9e11ddaf30d7b9dfa767f4cc567bc4c11111513eadd984a27cffb490d3eaf40ca4ab51097a983c397b4fb91b8cdaedb3b926a62396032",
+                        "sha1": "d21c64810215fb90fc1c4bfadaff4dff9831a7c6"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 1127050,
+                    "date_published": "2026-12-09T02:14:48.172086Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "4n7n9Oc5TEhLIocE",
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "yosbr"
+            },
+            "name": {
+                "modrinth": "Your Options Shall Be Respected (YOSBR)"
+            },
+            "id": {
+                "modrinth": "WwbubTsV"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "yosbr-0.1.2.jar",
+                    "mc_versions": [
+                        "1.14",
+                        "1.14.1",
+                        "1.14.2",
+                        "1.14.3",
+                        "1.14.4",
+                        "1.15",
+                        "1.15.1",
+                        "1.15.2",
+                        "1.16",
+                        "1.16.1",
+                        "1.16.2",
+                        "1.16.3",
+                        "1.16.4",
+                        "1.16.5",
+                        "1.17",
+                        "1.17.1",
+                        "1.18",
+                        "1.18.1",
+                        "1.18.2",
+                        "1.19",
+                        "1.19.1",
+                        "1.19.2",
+                        "1.19.3",
+                        "1.19.4",
+                        "1.20",
+                        "1.20.1",
+                        "1.20.2",
+                        "1.20.3",
+                        "1.20.4",
+                        "1.20.5",
+                        "1.20.6",
+                        "1.21",
+                        "1.21.1",
+                        "1.21.10",
+                        "1.21.11",
+                        "1.21.2",
+                        "1.21.3",
+                        "1.21.4",
+                        "1.21.5",
+                        "1.21.6",
+                        "1.21.7",
+                        "1.21.8",
+                        "1.21.9",
+                        "26.1",
+                        "26.1.1",
+                        "26.1.2",
+                        "26.2",
+                        "26.2-pre-1",
+                        "26.2-pre-2",
+                        "26.2-pre-3",
+                        "26.2-pre-4",
+                        "26.2-pre-5",
+                        "26.2-pre-6",
+                        "26.2-rc-1",
+                        "26.2-rc-2",
+                        "26.2-snapshot-1",
+                        "26.2-snapshot-2",
+                        "26.2-snapshot-3",
+                        "26.2-snapshot-4",
+                        "26.2-snapshot-5",
+                        "26.2-snapshot-6",
+                        "26.2-snapshot-7",
+                        "26.2-snapshot-8",
+                        "26.3",
+                        "26.3-pre-1",
+                        "26.3-pre-2",
+                        "26.3-pre-3",
+                        "26.3-rc-1",
+                        "26.3-rc-2",
+                        "26.3-rc-3",
+                        "26.3-snapshot-1",
+                        "26.3-snapshot-10",
+                        "26.3-snapshot-2",
+                        "26.3-snapshot-3",
+                        "26.3-snapshot-4",
+                        "26.3-snapshot-5",
+                        "26.3-snapshot-6",
+                        "26.3-snapshot-7",
+                        "26.3-snapshot-8",
+                        "26.3-snapshot-9",
+                        "26.4-snapshot-1",
+                        "26w14a"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/WwbubTsV/versions/KMOzdYko/yosbr-0.1.2.jar",
+                    "id": "KMOzdYko",
+                    "parent_id": "WwbubTsV",
+                    "hashes": {
+                        "sha512": "254f2225f6446523aa8c8274e83b31e27f3b2afc8fe4f490fb1b169dd518e10c7993acda5db0ab597474ddf9d69506b5e794242fada1e2f89ed7bf9d412a8f78",
+                        "sha1": "f0340e9c0bc95d67f3f3e9c1cd79b61054af11f9"
+                    },
+                    "required_dependencies": [],
+                    "size": 17373,
+                    "date_published": "2023-06-12T08:06:07.649412Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "QANrA9JcWeE0a2tA",
+            "pakku_links": [
+                "az8NyXl9Un8gRABT",
+                "538Hur49P5eD1vaF",
+                "tXa32V3p1s0T1ST3"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "zoomify"
+            },
+            "name": {
+                "modrinth": "Zoomify (Zoom)"
+            },
+            "id": {
+                "modrinth": "w7ThoJFB"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "zoomify-2.17.2+mc26.2-universal.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/w7ThoJFB/versions/2G1MPaaj/zoomify-2.17.2+mc26.2-universal.jar",
+                    "id": "2G1MPaaj",
+                    "parent_id": "w7ThoJFB",
+                    "hashes": {
+                        "sha512": "05229670a0b301924b45b0f8ad4e3a7bbbbd9147c04ca225decd0d75ed4e85411dde622972b0ba8fe879333f252c61a3dd88d78ba757e7434b2b2d89724422e0",
+                        "sha1": "8e72f0b485593663dfdaddf1979121bf412b54a5"
+                    },
+                    "required_dependencies": [
+                        "1eAoo2KR",
+                        "Ha28R6CL",
+                        "P7dR8mSH",
+                        "1vrSzlao"
+                    ],
+                    "size": 580148,
+                    "date_published": "2026-12-09T04:08:02.342892Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "tKR8gdpl1Qwod0Md",
+            "pakku_links": [
+                "tXa32V3p1s0T1ST3",
+                "oBCe0jOGN8SI0TTP"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "voxy"
+            },
+            "name": {
+                "modrinth": "voxy"
+            },
+            "id": {
+                "modrinth": "fxxUqruK"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "voxy-0.2.19-beta.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://cdn.modrinth.com/data/fxxUqruK/versions/LzyXnE51/voxy-0.2.19-beta.jar",
+                    "id": "LzyXnE51",
+                    "parent_id": "fxxUqruK",
+                    "hashes": {
+                        "sha512": "9071acefff00f952b049134f7ee8b5c8be27646ade992274f9a32e4adf7ad0932f9755530fa212a8e65cc23b3ed5dc643af139be83fcb89c778d8c8e723b9c3a",
+                        "sha1": "a345fbd2b2d1e378452763e2864f1056b212ac98"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH",
+                        "AANobbMI"
+                    ],
+                    "size": 12662161,
+                    "date_published": "2026-08-29T02:27:36.092755Z"
+                }
+            ]
+        }
+    ],
+    "lockfile_version": 2
 }
