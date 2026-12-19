@@ -1,5 +1,13 @@
 {
   "name": "client-26.4",
   "version": "0.1.0",
-  "overrides": []
+  "overrides": [],
+  "projects": {
+    "VSNURh3q": {
+      "side": "BOTH"
+    },
+    "Re6xQ62Z": {
+      "side": "BOTH"
+    }
+  }
 }
