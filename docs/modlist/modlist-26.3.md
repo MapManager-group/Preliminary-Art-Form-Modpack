@@ -20,6 +20,7 @@
 | [Radial](https://modrinth.com/mod/radial) | 通过轮盘菜单选择常用操作 | Fabric API<br>关联 Lorian’s Arch Orbit | 快捷操作 |
 | [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | 用拖动和滚轮快速转移物品 | — | 物品管理 |
 | [Zoomify (Zoom)](https://modrinth.com/mod/zoomify) | 放大远处的建筑细节并调节倍率 | Fabric API、Fabric Language Kotlin、YACL | 视角控制 |
+| [IME Shift Fix](https://github.com/KamishiroKomugi/IME-Shift-Fix) | 修复 Windows 输入法下右 Shift 失效或误触未绑定操作的问题 | — | 输入修复、自托管 |
 | [Too Many Shortcuts](https://modrinth.com/mod/too-many-shortcuts) | 扩展按键绑定方式，支持组合键 | Fabric API、Fabric Language Kotlin | 快捷键 |
 | [XPlus KeyHints](https://modrinth.com/mod/xplus-keyhints) | 在游戏内显示按键提示和操作指引 | Fabric API | 快捷键、引导 |
 
