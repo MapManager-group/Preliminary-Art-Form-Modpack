@@ -1,0 +1,25 @@
+{
+  "Generic": {
+    "areaSelectionsPerWorld": true,
+    "customSchematicBaseDirectoryEnabled": false,
+    "easyPlaceMode": false,
+    "pasteNbtRestoreBehavior": "none",
+    "translationLanguage": "zh_cn",
+    "translationMode": "vanilla"
+  },
+  "Visuals": {
+    "ignoreExistingBlocks": false,
+    "ignoreExistingFluids": false,
+    "enableRendering": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    }
+  },
+  "Hotkeys": {
+    "openGuiMainMenu": {
+      "keys": "L"
+    }
+  }
+}

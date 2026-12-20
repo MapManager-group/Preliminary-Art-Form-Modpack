@@ -1,0 +1,11 @@
+{
+  "Generic": {
+    "actionbarHudTicks": 60,
+    "configWriteMethod": "temp_and_rename",
+    "openGuiConfigs": {
+      "keys": "A,C"
+    },
+    "translationLanguage": "zh_cn",
+    "translationMode": "vanilla"
+  }
+}
