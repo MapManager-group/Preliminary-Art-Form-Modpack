@@ -35,9 +35,8 @@ pnpm build --target client-26.3
 
 ## 项目文档
 
-- [客户端 Mod 清单](docs/modlist)
-- [更新日志](docs/CHANGELOG.md)
-- [贡献指南与提交规范](CONTRIBUTING.md)
+- [客户端 Mod 清单](docs/modlist) · [默认按键绑定](docs/keybindings.md)
+- [更新日志](docs/CHANGELOG.md) · [贡献指南与提交规范](CONTRIBUTING.md)
 - [工程与实例](docs/packsmith/instances.md) · [托管依赖与自有文件](docs/packsmith/content.md)
 - [从实机采集和迁移](docs/packsmith/intake.md) · [构建与发布](docs/packsmith/release.md)
 

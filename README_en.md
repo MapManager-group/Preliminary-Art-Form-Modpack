@@ -35,9 +35,9 @@ Alternatively, run `pnpm menu` and use Tab to switch targets. Find the pack, bui
 
 ## Documentation
 
-- [Client mod list](docs/modlist)
-- [Changelog](docs/CHANGELOG.md)
-- [Contributing](CONTRIBUTING.md) · [Projects](docs/packsmith/instances.md) · [Dependencies](docs/packsmith/content.md)
+- [Client mod list](docs/modlist) · [Default key bindings](docs/keybindings.md)
+- [Changelog](docs/CHANGELOG.md) · [Contributing](CONTRIBUTING.md)
+- [Projects](docs/packsmith/instances.md) · [Dependencies](docs/packsmith/content.md)
 - [Import from a test instance](docs/packsmith/intake.md) · [Build and release](docs/packsmith/release.md)
 
 ## License and credits
