@@ -1537,6 +1537,43 @@
             ]
         },
         {
+            "pakku_id": "XA0XtsRzroBFvkG0",
+            "type": "DATA_PACK",
+            "side": "SERVER",
+            "slug": {
+                "modrinth": "higher-heights-datapack"
+            },
+            "name": {
+                "modrinth": "Higher Heights"
+            },
+            "id": {
+                "modrinth": "neXxXU3U"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "HigherHeightsUltimate2032_26.3.zip",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "datapack"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/neXxXU3U/versions/fFF5mFnO/HigherHeightsUltimate2032_26.3.zip",
+                    "id": "fFF5mFnO",
+                    "parent_id": "neXxXU3U",
+                    "hashes": {
+                        "sha512": "7ebcc7b6aeb3d1a8411101b63f945549c06e04bab1101a8b1dbe62f4a77ac376e743c1b2f836d6825c612c1f5d129e9a714f396376c7d34a56bba73cff200d9b",
+                        "sha1": "67cfa7a53d1a2a8f967c881607004c39b212a317"
+                    },
+                    "required_dependencies": [],
+                    "size": 993637,
+                    "date_published": "2026-09-16T21:04:52.386890Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "BZaAJkGYaqYi3sAm",
             "type": "MOD",
             "side": "CLIENT",
