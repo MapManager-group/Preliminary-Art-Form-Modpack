@@ -12,15 +12,13 @@
 
 ## 客户端工程
 
-本仓库使用 [Packsmith](https://github.com/DavidBlackCN/Packsmith) 和 [Pakku](https://github.com/juraj-hrivnak/Pakku) 维护 Fabric 客户端，按 Minecraft 版本分别导出 Modrinth `.mrpack`。使用 Axiom、WorldEdit 和 Litematica 等工具进行建筑编辑、选区操作和投影校验。联机时，服务器需要提供相应的编辑能力和权限。
+本仓库使用 [Packsmith](https://github.com/DavidBlackCN/Packsmith) 和 [Pakku](https://github.com/juraj-hrivnak/Pakku) 维护 Fabric 客户端，按 Minecraft 版本分别导出 Modrinth `.mrpack`。
 
-| Minecraft | 工程目录 | 实例 ID |
-| --- | --- | --- |
-| 26.2 | [packs/client-26.2](packs/client-26.2) | `client-26.2` |
-| 26.3 | [packs/client-26.3](packs/client-26.3) | `client-26.3` |
-| 26.4 | [packs/client-26.4](packs/client-26.4) | `client-26.4` |
-
-开发分支正在迁移。各版本的可用 Mod 不完全相同，自有 Mod、默认配置、资源包和光影另行维护。游玩请从 [Releases](https://github.com/MapManager-group/Preliminary-Art-Form-Modpack/releases) 选择对应版本，用支持 Modrinth 整合包的启动器导入。
+| Minecraft | 工程目录                              | 实例 ID         |
+| --------- | ------------------------------------- | --------------- |
+| 26.2      | [packs/client-26.2](packs/client-26.2) | `client-26.2` |
+| 26.3      | [packs/client-26.3](packs/client-26.3) | `client-26.3` |
+| 26.4      | [packs/client-26.4](packs/client-26.4) | `client-26.4` |
 
 ## 本地检查与构建
 
@@ -37,12 +35,12 @@ pnpm build --target client-26.3
 
 ## 项目文档
 
-- [更新日志](docs/CHANGELOG.md) · [早期版本](docs/CHANGELOG-v1.md)
+- [客户端 Mod 清单](docs/modlist)
+- [更新日志](docs/CHANGELOG.md)
 - [贡献指南与提交规范](CONTRIBUTING.md)
-- [工程与实例](docs/instances.md) · [托管依赖与自有文件](docs/content.md)
-- [从实机采集和迁移](docs/intake.md) · [构建与发布](docs/release.md)
-- [旧版工作流归档](docs/v2/WORKFLOW_ARCHITECTURE.md)
+- [工程与实例](docs/packsmith/instances.md) · [托管依赖与自有文件](docs/packsmith/content.md)
+- [从实机采集和迁移](docs/packsmith/intake.md) · [构建与发布](docs/packsmith/release.md)
 
 ## 许可证与来源
 
-项目沿用 [MIT 许可证](LICENSE)。当前工作流基于 [Packsmith](https://github.com/DavidBlackCN/Packsmith)，保留[模板的 CC0 1.0 文本](LICENSE-CC0)。早期 v2 工作流来自 [DB-Modpack-Dev-Workflow](https://github.com/DavidBlackCN/DB-Modpack-Dev-Workflow)。第三方 Mod、工具和素材遵循各自许可证。
+项目沿用 [MIT 许可证](LICENSE)。当前工作流基于 [Packsmith](https://github.com/DavidBlackCN/Packsmith)。第三方 Mod、工具和素材遵循各自许可证。

@@ -12,15 +12,13 @@ A simple yet comprehensive modpack dedicated to building, with the creative tool
 
 ## Fabric clients
 
-We use [Packsmith](https://github.com/DavidBlackCN/Packsmith) and [Pakku](https://github.com/juraj-hrivnak/Pakku) to export a separate Modrinth `.mrpack` for each Minecraft version. Axiom, WorldEdit and Litematica support editing, selections and schematic checks. Multiplayer editing requires server support and permission.
+We use [Packsmith](https://github.com/DavidBlackCN/Packsmith) and [Pakku](https://github.com/juraj-hrivnak/Pakku) to export a separate Modrinth `.mrpack` for each Minecraft version.
 
-| Minecraft | Project | Target ID |
-| --- | --- | --- |
-| 26.2 | [packs/client-26.2](packs/client-26.2) | `client-26.2` |
-| 26.3 | [packs/client-26.3](packs/client-26.3) | `client-26.3` |
-| 26.4 | [packs/client-26.4](packs/client-26.4) | `client-26.4` |
-
-Migration is in progress. Mod availability varies by version. Custom mods, default settings, resource packs and shaders are maintained separately. To play, choose a build from [Releases](https://github.com/MapManager-group/Preliminary-Art-Form-Modpack/releases) and import it into a launcher that supports Modrinth packs.
+| Minecraft | Project                               | Target ID       |
+| --------- | ------------------------------------- | --------------- |
+| 26.2      | [packs/client-26.2](packs/client-26.2) | `client-26.2` |
+| 26.3      | [packs/client-26.3](packs/client-26.3) | `client-26.3` |
+| 26.4      | [packs/client-26.4](packs/client-26.4) | `client-26.4` |
 
 ## Check and build
 
@@ -37,11 +35,11 @@ Alternatively, run `pnpm menu` and use Tab to switch targets. Find the pack, bui
 
 ## Documentation
 
-- [Changelog](docs/CHANGELOG.md) · [Earlier releases](docs/CHANGELOG-v1.md)
-- [Contributing](CONTRIBUTING.md) · [Projects](docs/instances.md) · [Dependencies](docs/content.md)
-- [Import from a test instance](docs/intake.md) · [Build and release](docs/release.md)
-- [Archived v2 workflow](docs/v2/WORKFLOW_ARCHITECTURE.md)
+- [Client mod list](docs/modlist)
+- [Changelog](docs/CHANGELOG.md)
+- [Contributing](CONTRIBUTING.md) · [Projects](docs/packsmith/instances.md) · [Dependencies](docs/packsmith/content.md)
+- [Import from a test instance](docs/packsmith/intake.md) · [Build and release](docs/packsmith/release.md)
 
 ## License and credits
 
-The project retains its [MIT license](LICENSE). The current workflow is based on [Packsmith](https://github.com/DavidBlackCN/Packsmith). The [CC0 1.0 text](LICENSE-CC0) covers the original template. The previous workflow used [DB-Modpack-Dev-Workflow](https://github.com/DavidBlackCN/DB-Modpack-Dev-Workflow). Third-party mods, tools and assets retain their own licenses.
+The project retains its [MIT license](LICENSE). The current workflow is based on [Packsmith](https://github.com/DavidBlackCN/Packsmith). Third-party mods, tools and assets retain their own licenses.
