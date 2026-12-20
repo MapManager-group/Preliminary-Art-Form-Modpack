@@ -4,6 +4,7 @@
 
 | 模组 | 用途 | 前置/关联 | 标签 |
 | --- | --- | --- | --- |
+| [Lorian’s Arch Orbit](https://github.com/MapManager-group/Lorian-Arch-Orbit) | 使用建筑色轮、调整交互距离、显示不可见方块并切换远景模式 | Architectury API、Fabric API<br>关联 Radial、Bobby、Voxy | 建筑辅助、选材、自托管 |
 | [Axiom](https://modrinth.com/mod/axiom) | 使用选区、笔刷和地形工具编辑世界 | Fabric API | 建筑编辑 |
 | [WorldEdit](https://modrinth.com/mod/worldedit) | 批量填充、替换、复制和粘贴方块 | — | 建筑编辑 |
 | [WorldEdit CUI](https://modrinth.com/mod/worldedit-cui) | 在世界中显示 WorldEdit 选区边界 | 关联 WorldEdit | 建筑编辑、可视化 |
@@ -16,7 +17,7 @@
 | [Better Search](https://modrinth.com/mod/bettersearch) | 支持用多种语言搜索物品 | Fabric API | 选材、搜索 |
 | [Jade](https://modrinth.com/mod/jade) | 显示准星所指方块或实体的信息 | Fabric API | 信息显示 |
 | [Command Keys](https://modrinth.com/mod/commandkeys) | 将常用命令绑定到按键 | Mod Menu | 快捷键 |
-| [Radial](https://modrinth.com/mod/radial) | 通过轮盘菜单选择常用操作 | Fabric API | 快捷操作 |
+| [Radial](https://modrinth.com/mod/radial) | 通过轮盘菜单选择常用操作 | Fabric API<br>关联 Lorian’s Arch Orbit | 快捷操作 |
 | [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | 用拖动和滚轮快速转移物品 | — | 物品管理 |
 | [Zoomify (Zoom)](https://modrinth.com/mod/zoomify) | 放大远处的建筑细节并调节倍率 | Fabric API、Fabric Language Kotlin、YACL | 视角控制 |
 | [Too Many Shortcuts](https://modrinth.com/mod/too-many-shortcuts) | 扩展按键绑定方式，支持组合键 | Fabric API、Fabric Language Kotlin | 快捷键 |
