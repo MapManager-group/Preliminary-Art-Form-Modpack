@@ -1,0 +1,15 @@
+{
+  "compact_list": true,
+  "count_libraries": true,
+  "count_children": true,
+  "count_hidden_mods": true,
+  "mods_button_style": "icon",
+  "game_menu_button_style": "icon",
+  "mod_count_location": "title_screen",
+  "show_libraries": "with_config",
+  "translate_names": true,
+  "translate_descriptions": true,
+  "quick_configure": true,
+  "modify_title_screen": true,
+  "modify_game_menu": true
+}
