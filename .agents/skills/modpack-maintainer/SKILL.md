@@ -37,7 +37,8 @@ description: 对照 Minecraft 实机与 Packsmith 实例，按功能整理 Mod�
 
 ## 多版本与依赖
 
-- 用 `pnpm --silent mp deps compare --json` 按平台和项目 ID 对照各实例。工程较大时先看 `partial`、`different`、`missing-file` 和读取错误，再追踪用户关心的项目。读取失败的实例不能视作缺少依赖。
+- 用 `pnpm --silent mp deps compare --json` 按平台、项目 ID 和类型对照各实例。工程较大时先看 `partial`、`different`、`missing-file` 和读取错误，再追踪用户关心的项目。读取失败的实例不能视作缺少依赖。
+- 项目同时提供 JAR 和数据包时，在 `deps search` 和 `deps add` 中用 `--type datapack` 选择 ZIP。核对游戏版本、文件名和用途。预览的 `side` 表示分发侧别，`lockSide` 表示被配置覆盖的锁内值。仅客户端预置不代表自动在世界中启用。
 - 用 `pnpm --silent mp migration --from <id> --mc <版本> --loader <加载器> --loader-version <版本> --json` 评估新版。检查 `available`、`missing`、`manual` 和 `files`。逐项核对自有 JAR 的加载器和前置、资源包格式、脚本 API 与配置键。离线时加 `--offline`，仅使用现有证据，跳过联网搜寻和依赖解析。
 - 缺少适配时，先说清原项目提供的功能。用 `pnpm --silent mp deps search "<关键词>" --json` 找候选，再用 `pnpm --silent mp deps search <项目ID> --target <实例ID> --json` 查已登记实例的适配文件。默认 Modrinth，查询 CurseForge 加 `--platform curseforge`。列出项目 ID、发布 ID、版本范围、依赖差别和仍需实测的内容。只查到项目名称或新版尚未核实时标为待验证。由维护者决定沿用旧版、暂缓或试用替代项目。
 - 多实例增删更新按 `pnpm mp deps --help` 生成预览。检查退出码和各实例的 `issues`、`preview.changes`、`preview.diffPath`。逐个核对获批的实例和编号，用 `pnpm mp deps apply --prepared <编号> --target <实例ID>` 写入锁。锁变化后重新对照，避免继续使用旧审查。按需另行构建。
