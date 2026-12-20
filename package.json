@@ -1,6 +1,6 @@
 {
   "name": "packsmith-template",
-  "version": "3.0.0-dev.7",
+  "version": "3.0.0-dev.8",
   "private": true,
   "type": "module",
   "packageManager": "pnpm@10.28.2",
@@ -21,7 +21,7 @@
     "build": "packsmith build"
   },
   "devDependencies": {
-    "@packsmith/cli": "3.0.0-dev.7",
+    "@packsmith/cli": "3.0.0-dev.8",
     "czg": "1.14.0"
   }
 }
