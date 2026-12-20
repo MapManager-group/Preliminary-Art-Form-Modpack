@@ -1,0 +1,5 @@
+enabled = true
+
+[debug]
+printOptimization = false
+dumpClasses = false

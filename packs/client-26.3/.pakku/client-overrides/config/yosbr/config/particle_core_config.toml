@@ -1,0 +1,4 @@
+version = 1
+cullingBehavior = "BOUNDING_BOX"
+asynchronousTicking = false
+reduceAllChance = 0.0
