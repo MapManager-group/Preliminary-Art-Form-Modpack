@@ -42,6 +42,7 @@
 | [ImmediatelyFast](https://modrinth.com/mod/immediatelyfast) | 加快界面、文字等即时渲染 | — | 渲染优化 |
 | [Debugify](https://modrinth.com/mod/debugify) | 修复原版游戏中的已知问题 | — | 错误修复 |
 | [C2ME](https://modrinth.com/mod/c2me-fabric) | 并行处理区块生成、加载和读写 | — | 区块优化 |
+| [macOS Input Fixes](https://modrinth.com/mod/macos-input-fixes) | 修复 macOS 下 Shift 滚动和 Control 点击的输入问题 | — | 输入修复、macOS |
 | [Ixeris](https://modrinth.com/mod/ixeris) | 独立处理输入事件，减轻高回报率鼠标带来的卡顿 | — | 输入优化 |
 | [Jasione](https://modrinth.com/mod/jasione) | 减少读取枚举值时产生的临时数组 | — | 内存优化 |
 | [Particle Core](https://modrinth.com/mod/particle-core) | 剔除不可见粒子，按类型控制粒子生成量 | Fabric API、Fabric Language Kotlin、Fzzy Config | 粒子优化 |
@@ -66,6 +67,8 @@
 
 | 模组 | 用途 | 前置/关联 | 标签 |
 | --- | --- | --- | --- |
+| [Cubes Without Borders](https://modrinth.com/mod/cubes-without-borders) | 使用无边框全屏窗口，方便切换到其他应用 | 可选关联 Mod Menu、YACL、Cloth Config | 窗口管理 |
+| [Progress Peek](https://modrinth.com/mod/progresspeek) | 在任务栏显示游戏加载进度 | — | 界面、加载提示 |
 | [Mod Menu](https://modrinth.com/mod/modmenu) | 查看已安装模组并打开配置界面 | Fabric API、Text Placeholder API | 模组管理 |
 | [YOSBR](https://modrinth.com/mod/yosbr) | 首次启动时提供默认选项，保留玩家后续修改 | — | 默认设置 |
 | [Simple Menu](https://modrinth.com/mod/simple-menu) | 自定义主菜单按钮、样式和窗口标题 | Collective | 界面定制 |
@@ -83,6 +86,8 @@
 | [Chat Animation](https://modrinth.com/mod/chatanimation) | 为新消息添加平滑入场动画 | — | 聊天 |
 | [Locator Heads](https://modrinth.com/mod/locator-heads) | 在定位栏中用头像标识玩家 | Fabric API | 联机、定位 |
 | [LAN World Plug-n-Play (mcwifipnp)](https://modrinth.com/mod/mcwifipnp) | 扩展单人世界对局域网开放时的设置 | Fabric API | 局域网联机 |
+| [Fast Server Pings](https://modrinth.com/mod/fastserverpings) | 加快多人游戏服务器列表的状态刷新 | — | 联机、性能优化 |
+| [ViaFabricPlus](https://modrinth.com/mod/viafabricplus) | 选择协议版本，连接其他游戏版本的服务器 | Fabric API | 联机、跨版本 |
 | [Auto Reconnect Reforged](https://modrinth.com/mod/autoreconnectrf) | 断开连接后自动尝试重连服务器 | Mod Menu、YACL | 联机 |
 | [3D Skin Layers](https://modrinth.com/mod/3dskinlayers) | 将玩家皮肤的外层显示为立体模型 | Fabric API | 外观 |
 | [Capes](https://modrinth.com/mod/capes) | 显示来自多个平台的玩家披风 | Fabric API、Fabric Language Kotlin | 外观 |
