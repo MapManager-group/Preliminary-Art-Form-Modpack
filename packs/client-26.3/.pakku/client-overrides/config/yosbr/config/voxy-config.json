@@ -1,0 +1,7 @@
+{
+  "enabled": false,
+  "enable_rendering": false,
+  "ingest_enabled": false,
+  "section_render_distance": 16.0,
+  "sub_division_size": 64.0
+}
