@@ -73,7 +73,6 @@
 | [YOSBR](https://modrinth.com/mod/yosbr) | 首次启动时提供默认选项，保留玩家后续修改 | — | 默认设置 |
 | [Simple Menu](https://modrinth.com/mod/simple-menu) | 自定义主菜单按钮、样式和窗口标题 | Collective | 界面定制 |
 | [ModListMemory](https://modrinth.com/mod/modlistmemory) | 记住模组列表滚动位置或置顶最近查看的模组 | Cloth Config API、Mod Menu | 模组管理 |
-| [Mod Loading Screen](https://modrinth.com/mod/mod-loading-screen) | 显示模组加载进度 | — | 加载界面 |
 | [Language Reload](https://modrinth.com/mod/language-reload) | 加快语言切换，支持备用语言 | Fabric API | 语言 |
 | [EnhancedTooltips](https://modrinth.com/mod/enhancedtooltips) | 扩展物品悬停提示 | Fabric API、YACL | 信息显示 |
 | [Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap) | 在屏幕角落显示周围地形并标记路径点 | Fabric API | 地图 |
