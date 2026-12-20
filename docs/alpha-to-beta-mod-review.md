@@ -2,23 +2,24 @@
 
 ## 不再随包提供
 
-| 类别       | 模组                                  | 原因                                                     |
-| ---------- | ------------------------------------- | -------------------------------------------------------- |
-| 性能与光影 | Async                                 | 服务器 Mod，兼容性风险大                                 |
-| 性能与光影 | AsyncParticles                        | 异步粒子兼容性风险大                                     |
-| 性能与光影 | BadOptimizations                      | 可能涉及光照贴图、粒子和方块实体渲染缓存，优化收益不明显 |
-| 性能与光影 | Fast Noise                            | 对建筑用客户端优化收益不明显                             |
-| 性能与光影 | Faster Iris Shadow Mapper（FISM）     | Iris更新已包含其功能                                     |
-| 性能与光影 | More Culling                          | 影响建筑细节渲染                                         |
-| 联机与协议 | Packet Fixer                          | 对建筑用客户端优化收益不明显                             |
-| 前置库     | Forge Config API Port                 | 关联 Mod 不再使用                                        |
-| 前置库     | LibJF                                 | 关联 Mod 不再使用                                        |
-| 前置库     | ZConfig                               | 关联 Mod 不再使用                                        |
-| 界面与窗口 | Buildup Menu Button                   | 后续更换方案                                             |
-| 界面与窗口 | Visual Keymap                         | 更换为 XPlus KeyHints                                    |
-| 媒体播放   | Mcedia Core                           | 依服务器实际需求而定                                     |
-| 媒体播放   | Mcedia China Media Platforms Resolver | 依服务器实际需求而定                                     |
-| 媒体播放   | McediaTV                              | 依服务器实际需求而定                                     |
+| 类别        | 模组                                  | 原因                                                     |
+| ----------- | ------------------------------------- | -------------------------------------------------------- |
+| 性能与光影  | Async                                 | 服务器 Mod，兼容性风险大                                 |
+| 性能与光影  | AsyncParticles                        | 异步粒子兼容性风险大                                     |
+| 性能与光影  | BadOptimizations                      | 可能涉及光照贴图、粒子和方块实体渲染缓存，优化收益不明显 |
+| 性能与光影  | Fast Noise                            | 对建筑用客户端优化收益不明显                             |
+| 性能与光影  | Faster Iris Shadow Mapper（FISM）     | Iris更新已包含其功能                                     |
+| 性能与光影  | More Culling                          | 影响建筑细节渲染                                         |
+| 联机与协议  | Packet Fixer                          | 对建筑用客户端优化收益不明显                             |
+| 前置库      | Forge Config API Port                 | 关联 Mod 不再使用                                        |
+| 前置库      | LibJF                                 | 关联 Mod 不再使用                                        |
+| 前置库      | ZConfig                               | 关联 Mod 不再使用                                        |
+| 界面与窗口  | Buildup Menu Button                   | 后续更换方案                                             |
+| 界面与窗口  | Mod Loading Screen                    | 对建筑用客户端优化收益不明显                             |
+| 界面与窗口  | Visual Keymap                         | 更换为 XPlus KeyHints                                    |
+| 媒体播放    | Mcedia Core                           | 依服务器实际需求而定                                     |
+| 媒体播放    | Mcedia China Media Platforms Resolver | 依服务器实际需求而定                                     |
+| 媒体播放    | McediaTV                              | 依服务器实际需求而定                                     |
 
 ## 其他新增模组
 
