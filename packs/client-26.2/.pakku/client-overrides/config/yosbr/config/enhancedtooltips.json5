@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "general": {
+    "rarityTooltip": true,
+    "itemBadges": true,
+    "removeAllSpacing": false
+  },
+  "popUpAnimation": {
+    "enabled": true,
+    "time": 1.5,
+    "magnitude": 1.0
+  },
+  "itemPreviewAnimation": {
+    "enabled": false,
+    "time": 1.0,
+    "magnitude": 2.0
+  },
+  "border": {
+    "borderColor": "RARITY",
+    "customBorderColors": {
+      "common": "#5000FF50",
+      "uncommon": "#FFFF55FF",
+      "rare": "#55FFFFFF",
+      "epic": "#FF00FFFF",
+      "endColor": "#5000FF50"
+    }
+  },
+  "background": {
+    "backgroundMode": "DEFAULT",
+    "backgroundColor": "#100010F0"
+  },
+  "foodAndDrinks": {
+    "hungerTooltip": false,
+    "saturationTooltip": false,
+    "effectsTooltip": "OFF"
+  },
+  "mobs": {
+    "rotationSpeed": 0.20000000298023224,
+    "armorTooltip": "OFF",
+    "horseArmorTooltip": false,
+    "nautilusArmorTooltip": false,
+    "wolfArmorTooltip": false,
+    "bucketTooltip": false,
+    "spawnEggTooltip": false,
+    "disableEmfModels": false
+  },
+  "mapTooltip": {
+    "enabled": true
+  },
+  "paintingTooltip": {
+    "enabled": true
+  },
+  "bannerPatternTooltip": {
+    "enabled": true
+  },
+  "armorIconTooltip": {
+    "enabled": true
+  },
+  "durability": {
+    "durabilityTooltip": "VALUE",
+    "durabilityBar": false
+  },
+  "heldItemTooltip": {
+    "mode": "MINIMAL",
+    "showBackground": true,
+    "maxLines": 5,
+    "scaleFactor": 1.0,
+    "hideItemName": false,
+    "rarityTooltip": false,
+    "itemBadges": false,
+    "hungerTooltip": false,
+    "saturationTooltip": false,
+    "effectsTooltip": "WITHOUT_ICONS",
+    "durabilityTooltip": "OFF",
+    "durabilityBar": false,
+    "relVerPos": "BOTTOM",
+    "relHorPos": "CENTER",
+    "offsetX": 0,
+    "offsetY": 0,
+    "animation": false,
+    "duration": 500,
+    "magnitude": 10.0,
+    "easing": 2.0
+  }
+}
