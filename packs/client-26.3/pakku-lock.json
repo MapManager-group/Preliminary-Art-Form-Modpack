@@ -181,6 +181,119 @@
             ]
         },
         {
+            "pakku_id": "yyjJjGxizLCSjjTz",
+            "type": "SHADER",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "bsl-shaders"
+            },
+            "name": {
+                "modrinth": "BSL Shaders"
+            },
+            "id": {
+                "modrinth": "Q1vvjJYV"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "BSL_v10.1.9.zip",
+                    "mc_versions": [
+                        "26.3",
+                        "26.2",
+                        "26.1.2",
+                        "26.1.1",
+                        "26.1",
+                        "1.21.11",
+                        "1.21.10",
+                        "1.21.9",
+                        "1.21.8",
+                        "1.21.7",
+                        "1.21.6",
+                        "1.21.5",
+                        "1.21.4",
+                        "1.21.3",
+                        "1.21.2",
+                        "1.21.1",
+                        "1.21",
+                        "1.20.6",
+                        "1.20.5",
+                        "1.20.4",
+                        "1.20.3",
+                        "1.20.2",
+                        "1.20.1",
+                        "1.20",
+                        "1.19.4",
+                        "1.19.3",
+                        "1.19.2",
+                        "1.19.1",
+                        "1.19",
+                        "1.18.2",
+                        "1.18.1",
+                        "1.18",
+                        "1.17.1",
+                        "1.17",
+                        "1.16.5",
+                        "1.16.4",
+                        "1.16.3",
+                        "1.16.2",
+                        "1.16.1",
+                        "1.16",
+                        "1.15.2",
+                        "1.15.1",
+                        "1.15",
+                        "1.14.4",
+                        "1.14.3",
+                        "1.14.2",
+                        "1.14.1",
+                        "1.14",
+                        "1.13.2",
+                        "1.13.1",
+                        "1.13",
+                        "1.12.2",
+                        "1.12.1",
+                        "1.12",
+                        "1.11.2",
+                        "1.11.1",
+                        "1.11",
+                        "1.10.2",
+                        "1.10.1",
+                        "1.10",
+                        "1.9.4",
+                        "1.9.3",
+                        "1.9.2",
+                        "1.9.1",
+                        "1.9",
+                        "1.8.9",
+                        "1.8.8",
+                        "1.8.7",
+                        "1.8.6",
+                        "1.8.5",
+                        "1.8.4",
+                        "1.8.3",
+                        "1.8.2",
+                        "1.8.1",
+                        "1.8",
+                        "1.7.10"
+                    ],
+                    "loaders": [
+                        "iris",
+                        "optifine"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/Q1vvjJYV/versions/UOovZBcu/BSL_v10.1.9.zip",
+                    "id": "UOovZBcu",
+                    "parent_id": "Q1vvjJYV",
+                    "hashes": {
+                        "sha512": "859cce5cb6f4601bdf3e26b94411d3434e080c3af71086910eea558f00b1e5f8fd318efe8294caf408a54e1e6e0e7a04e738948bdeefb493de48e23ce88dd250",
+                        "sha1": "ca1e7c1ca62e131dec5fc2955f103066be92e92d"
+                    },
+                    "required_dependencies": [],
+                    "size": 1137645,
+                    "date_published": "2026-12-08T14:51:44.433366Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "JsxbaYD7MvrngvSV",
             "pakku_links": [
                 "KDHPobYElpOuN1rw"
@@ -626,6 +739,236 @@
             ]
         },
         {
+            "pakku_id": "TKmlg4GBXzWmP04i",
+            "type": "SHADER",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "complementary-reimagined"
+            },
+            "name": {
+                "modrinth": "Complementary Shaders - Reimagined"
+            },
+            "id": {
+                "modrinth": "HVnmMxH1"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "ComplementaryReimagined_r5.10.1.zip",
+                    "mc_versions": [
+                        "26.3",
+                        "26.2",
+                        "26.1.2",
+                        "26.1.1",
+                        "26.1",
+                        "1.21.11",
+                        "1.21.10",
+                        "1.21.9",
+                        "1.21.8",
+                        "1.21.7",
+                        "1.21.6",
+                        "1.21.5",
+                        "1.21.4",
+                        "1.21.3",
+                        "1.21.2",
+                        "1.21.1",
+                        "1.21",
+                        "1.20.6",
+                        "1.20.5",
+                        "1.20.4",
+                        "1.20.3",
+                        "1.20.2",
+                        "1.20.1",
+                        "1.20",
+                        "1.19.4",
+                        "1.19.3",
+                        "1.19.2",
+                        "1.19.1",
+                        "1.19",
+                        "1.18.2",
+                        "1.18.1",
+                        "1.18",
+                        "1.17.1",
+                        "1.17",
+                        "1.16.5",
+                        "1.16.4",
+                        "1.16.3",
+                        "1.16.2",
+                        "1.16.1",
+                        "1.16",
+                        "1.15.2",
+                        "1.15.1",
+                        "1.15",
+                        "1.14.4",
+                        "1.14.3",
+                        "1.14.2",
+                        "1.14.1",
+                        "1.14",
+                        "1.13.2",
+                        "1.13.1",
+                        "1.13",
+                        "1.12.2",
+                        "1.12.1",
+                        "1.12",
+                        "1.11.2",
+                        "1.11.1",
+                        "1.11",
+                        "1.10.2",
+                        "1.10.1",
+                        "1.10",
+                        "1.9.4",
+                        "1.9.3",
+                        "1.9.2",
+                        "1.9.1",
+                        "1.9",
+                        "1.8.9",
+                        "1.8.8",
+                        "1.8.7",
+                        "1.8.6",
+                        "1.8.5",
+                        "1.8.4",
+                        "1.8.3",
+                        "1.8.2",
+                        "1.8.1",
+                        "1.8",
+                        "1.7.10",
+                        "26.4",
+                        "26.4.1"
+                    ],
+                    "loaders": [
+                        "iris",
+                        "optifine"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip",
+                    "id": "fokAwHpM",
+                    "parent_id": "HVnmMxH1",
+                    "hashes": {
+                        "sha512": "0dd864b05e7682b7321111ffce667b7599bf61f8e99a53790a5fd6911cd16809e4b8f381b5d6b316e930e14eafafe1eb8b6e69a99c51459f931078edb224321e",
+                        "sha1": "7fc947d1e7032616e39d6adf8a7c5e6fc171b807"
+                    },
+                    "required_dependencies": [],
+                    "size": 567666,
+                    "date_published": "2026-12-03T19:11:47.398138Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "EOHD6S8lOGMawSVb",
+            "type": "SHADER",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "complementary-unbound"
+            },
+            "name": {
+                "modrinth": "Complementary Shaders - Unbound"
+            },
+            "id": {
+                "modrinth": "R6NEzAwj"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "ComplementaryUnbound_r5.10.1.zip",
+                    "mc_versions": [
+                        "26.3",
+                        "26.2",
+                        "26.1.2",
+                        "26.1.1",
+                        "26.1",
+                        "1.21.11",
+                        "1.21.10",
+                        "1.21.9",
+                        "1.21.8",
+                        "1.21.7",
+                        "1.21.6",
+                        "1.21.5",
+                        "1.21.4",
+                        "1.21.3",
+                        "1.21.2",
+                        "1.21.1",
+                        "1.21",
+                        "1.20.6",
+                        "1.20.5",
+                        "1.20.4",
+                        "1.20.3",
+                        "1.20.2",
+                        "1.20.1",
+                        "1.20",
+                        "1.19.4",
+                        "1.19.3",
+                        "1.19.2",
+                        "1.19.1",
+                        "1.19",
+                        "1.18.2",
+                        "1.18.1",
+                        "1.18",
+                        "1.17.1",
+                        "1.17",
+                        "1.16.5",
+                        "1.16.4",
+                        "1.16.3",
+                        "1.16.2",
+                        "1.16.1",
+                        "1.16",
+                        "1.15.2",
+                        "1.15.1",
+                        "1.15",
+                        "1.14.4",
+                        "1.14.3",
+                        "1.14.2",
+                        "1.14.1",
+                        "1.14",
+                        "1.13.2",
+                        "1.13.1",
+                        "1.13",
+                        "1.12.2",
+                        "1.12.1",
+                        "1.12",
+                        "1.11.2",
+                        "1.11.1",
+                        "1.11",
+                        "1.10.2",
+                        "1.10.1",
+                        "1.10",
+                        "1.9.4",
+                        "1.9.3",
+                        "1.9.2",
+                        "1.9.1",
+                        "1.9",
+                        "1.8.9",
+                        "1.8.8",
+                        "1.8.7",
+                        "1.8.6",
+                        "1.8.5",
+                        "1.8.4",
+                        "1.8.3",
+                        "1.8.2",
+                        "1.8.1",
+                        "1.8",
+                        "1.7.10",
+                        "26.4",
+                        "26.4.1"
+                    ],
+                    "loaders": [
+                        "iris",
+                        "optifine"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/R6NEzAwj/versions/6R8q1g3h/ComplementaryUnbound_r5.10.1.zip",
+                    "id": "6R8q1g3h",
+                    "parent_id": "R6NEzAwj",
+                    "hashes": {
+                        "sha512": "a4dd92aad49c96db70c12e5958febb45aea39db9d05705b9e7cab564c3e24c7b41ed39ce900a955747f2505728198b996320117429a26854781ec47264dbad02",
+                        "sha1": "25b3b06a6101c1e401e1d4074beaa9b23fe77cc5"
+                    },
+                    "required_dependencies": [],
+                    "size": 567670,
+                    "date_published": "2026-12-03T19:12:06.975843Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "CLGc0c5w8nIoHzMJ",
             "type": "MOD",
             "side": "SERVER",
@@ -738,6 +1081,43 @@
                     "required_dependencies": [],
                     "size": 355344,
                     "date_published": "2026-09-24T14:30:14.357620Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "LCVfwceKCsP1SgZI",
+            "type": "RESOURCE_PACK",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "default-dark-mode"
+            },
+            "name": {
+                "modrinth": "Default Dark Mode"
+            },
+            "id": {
+                "modrinth": "6SLU7tS5"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "Default-Dark-Mode-26.3-2026.12.0.zip",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "minecraft"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/6SLU7tS5/versions/9eI4vcjm/Default-Dark-Mode-26.3-2026.12.0.zip",
+                    "id": "9eI4vcjm",
+                    "parent_id": "6SLU7tS5",
+                    "hashes": {
+                        "sha512": "b46891b35b4c6e6c38d1d6684a0c03af0cfcfbf9cc64ab50ec98d1740f471447d13603de775da9f056e4d28527377c9fb62c06a43a52f74a9607f3c0bca11946",
+                        "sha1": "8e2402fc4f6290243af2222a8e1ea3add960e1d7"
+                    },
+                    "required_dependencies": [],
+                    "size": 763314,
+                    "date_published": "2026-12-12T20:36:13.599291Z"
                 }
             ]
         },
@@ -2912,6 +3292,78 @@
             ]
         },
         {
+            "pakku_id": "XG5salUZaNv9YZ0s",
+            "type": "SHADER",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "photon-shader"
+            },
+            "name": {
+                "modrinth": "Photon Shaders"
+            },
+            "id": {
+                "modrinth": "lLqFfGNs"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "photon_v1.4.zip",
+                    "mc_versions": [
+                        "1.16.5",
+                        "1.17",
+                        "1.17.1",
+                        "1.18",
+                        "1.18.1",
+                        "1.18.2",
+                        "1.19",
+                        "1.19.1",
+                        "1.19.2",
+                        "1.19.3",
+                        "1.19.4",
+                        "1.20",
+                        "1.20.1",
+                        "1.20.2",
+                        "1.20.3",
+                        "1.20.4",
+                        "1.20.5",
+                        "1.20.6",
+                        "1.21",
+                        "1.21.1",
+                        "1.21.10",
+                        "1.21.11",
+                        "1.21.2",
+                        "1.21.3",
+                        "1.21.4",
+                        "1.21.5",
+                        "1.21.6",
+                        "1.21.7",
+                        "1.21.8",
+                        "1.21.9",
+                        "26.1",
+                        "26.1.1",
+                        "26.1.2",
+                        "26.2",
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "iris",
+                        "optifine"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/lLqFfGNs/versions/BnGklH5y/photon_v1.4.zip",
+                    "id": "BnGklH5y",
+                    "parent_id": "lLqFfGNs",
+                    "hashes": {
+                        "sha512": "2dec87084dccf91a72a06235ecbfb3627f066699b5f70583f06077cba61433aedbfa6af28eb68bf1cdc726149cc3d9a587517cfab59e6a24e9d6a40b6874d655",
+                        "sha1": "96c7730f5891a42e39bbf1f0f5a98fa99628a7fe"
+                    },
+                    "required_dependencies": [],
+                    "size": 3857333,
+                    "date_published": "2026-10-19T12:27:40.842387Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "mNBP3KeWR6aGCeRz",
             "pakku_links": [
                 "KDHPobYElpOuN1rw"
@@ -3035,6 +3487,64 @@
                     ],
                     "size": 258082,
                     "date_published": "2026-09-24T19:57:32.368318Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "Pq6fKJxrmxzSfzGo",
+            "pakku_links": [
+                "W2hKQqoQIWQ9swHY"
+            ],
+            "type": "RESOURCE_PACK",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "rso-chinese-localized-pack"
+            },
+            "name": {
+                "modrinth": "Reese的钠视频界面汉化包(Reese's Sodium Options Chinese Localized Pack)"
+            },
+            "id": {
+                "modrinth": "mkaaIIAt"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "RSOTranslations.zip",
+                    "mc_versions": [
+                        "1.21",
+                        "1.21.1",
+                        "1.21.10",
+                        "1.21.11",
+                        "1.21.2",
+                        "1.21.3",
+                        "1.21.4",
+                        "1.21.5",
+                        "1.21.6",
+                        "1.21.7",
+                        "1.21.8",
+                        "1.21.9",
+                        "26.1",
+                        "26.1.1",
+                        "26.1.2",
+                        "26.2",
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "minecraft"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/mkaaIIAt/versions/2MYKY5Iq/RSOTranslations.zip",
+                    "id": "2MYKY5Iq",
+                    "parent_id": "mkaaIIAt",
+                    "hashes": {
+                        "sha512": "a59f0cfbf1758471e58e1e3ecc204a40015dd88a323d71c57b1195a4ee6105e412abc0acfaa5d0f751ec372369061a36fcacf623e5296d7523107ed2054675f4",
+                        "sha1": "c16acc6402b436bd03b49014bb1fae519df59241"
+                    },
+                    "required_dependencies": [
+                        "Bh37bMuy"
+                    ],
+                    "size": 22343,
+                    "date_published": "2026-07-17T07:55:04.988027Z"
                 }
             ]
         },
@@ -3581,6 +4091,73 @@
             ]
         },
         {
+            "pakku_id": "4XhDtmp5VXHRb0Hj",
+            "pakku_links": [
+                "imgRtL0XuzmCGy5n"
+            ],
+            "type": "RESOURCE_PACK",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "translations-for-sodium"
+            },
+            "name": {
+                "modrinth": "Translations for Sodium"
+            },
+            "id": {
+                "modrinth": "yfDziwn1"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "SodiumTranslations.zip",
+                    "mc_versions": [
+                        "26.4.1",
+                        "26.4",
+                        "26.3",
+                        "26.2",
+                        "26.1.2",
+                        "26.1.1",
+                        "26.1",
+                        "1.21.11",
+                        "1.21.10",
+                        "1.21.9",
+                        "1.21.8",
+                        "1.21.7",
+                        "1.21.6",
+                        "1.21.5",
+                        "1.21.4",
+                        "1.21.3",
+                        "1.21.2",
+                        "1.21.1",
+                        "1.21",
+                        "1.20.6",
+                        "1.20.5",
+                        "1.20.4",
+                        "1.20.3",
+                        "1.20.2",
+                        "1.20.1",
+                        "1.20"
+                    ],
+                    "loaders": [
+                        "minecraft"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/yfDziwn1/versions/4FTfregF/SodiumTranslations.zip",
+                    "id": "4FTfregF",
+                    "parent_id": "yfDziwn1",
+                    "hashes": {
+                        "sha512": "ec9b11fa545930ecd968af8cae037fd2caaeeacc0d0523ed7b879906efd902c3a642c350b5a8bdc50f798bf907c2653500d7b0fb2a6bf8869020fae35483c1d8",
+                        "sha1": "97fd04a6bf31a944b1947b6c0e8bafa17a4015d0"
+                    },
+                    "required_dependencies": [
+                        "AANobbMI"
+                    ],
+                    "size": 292497,
+                    "date_published": "2026-12-19T04:41:52.839083Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "BquA0IRzo9bvc4xl",
             "pakku_links": [
                 "rL4KgharpO9tsICg"
@@ -3869,6 +4446,64 @@
                     ],
                     "size": 8350817,
                     "date_published": "2026-12-14T22:44:18.236762Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "DcAtf3bMCPuH72vj",
+            "type": "RESOURCE_PACK",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "xearo-zh-cn"
+            },
+            "name": {
+                "modrinth": "Xaero地图汉化(MiniMap+WorldMap)"
+            },
+            "id": {
+                "modrinth": "f1l4fX9A"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "Xaero-Maps-zh_CN-26.6.3+1.47.4.zip",
+                    "mc_versions": [
+                        "26.4",
+                        "26.3",
+                        "26.2",
+                        "26.1.2",
+                        "26.1.1",
+                        "26.1",
+                        "1.21.11",
+                        "1.21.10",
+                        "1.21.8",
+                        "1.21.1",
+                        "1.21",
+                        "1.20.4",
+                        "1.20.1",
+                        "1.20",
+                        "1.19.2",
+                        "1.19.1",
+                        "1.18.2",
+                        "1.16.5",
+                        "1.16.4",
+                        "1.16.3",
+                        "1.16.2",
+                        "1.12.2"
+                    ],
+                    "loaders": [
+                        "minecraft"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/f1l4fX9A/versions/3qo4uycK/Xaero-Maps-zh_CN-26.6.3+1.47.4.zip",
+                    "id": "3qo4uycK",
+                    "parent_id": "f1l4fX9A",
+                    "hashes": {
+                        "sha512": "f56d26ca4202a957278a4b9bc4f1fbcd8d1039bddc0cd6f7266b58834cc7c9f724eb199c065e49643ed317ded5a8c79010826011583fd8bcd73e5e6b45a07f73",
+                        "sha1": "4931e73d6b7cafc1443e62c0294dad0fd6c91b25"
+                    },
+                    "required_dependencies": [],
+                    "size": 67527,
+                    "date_published": "2026-12-12T02:15:35.533916Z"
                 }
             ]
         },
