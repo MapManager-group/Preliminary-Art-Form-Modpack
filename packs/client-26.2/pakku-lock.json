@@ -2617,6 +2617,48 @@
             ]
         },
         {
+            "pakku_id": "a9djiP4kubtyIjhT",
+            "pakku_links": [
+                "tXa32V3p1s0T1ST3"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "modernfix-mvus"
+            },
+            "name": {
+                "modrinth": "ModernFix-mVUS"
+            },
+            "id": {
+                "modrinth": "TjSm1wrD"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "modernfix-5.27.21-build.1.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/TjSm1wrD/versions/L57PZeYe/modernfix-5.27.21-build.1.jar",
+                    "id": "L57PZeYe",
+                    "parent_id": "TjSm1wrD",
+                    "hashes": {
+                        "sha512": "29748d1008fc6d5483cf66b3180bcce761207b3978a8ee76cbf85a0cc96c2ae149da14b107a5d897dafbcb2ebff831894fcad27c9648f1f979e3ee4f5bd0e7fd",
+                        "sha1": "3c0af7b7fc7728667ef190b998adf26828a1bab6"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 1173968,
+                    "date_published": "2026-12-05T17:19:36.386338Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "ISy31KkXuQR0fveo",
             "pakku_links": [
                 "tXa32V3p1s0T1ST3"
@@ -2655,6 +2697,90 @@
                     ],
                     "size": 75872,
                     "date_published": "2026-06-16T18:58:14.228408Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "8X2aUyh5tK0jNsrr",
+            "pakku_links": [
+                "tXa32V3p1s0T1ST3"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "no-chat-reports"
+            },
+            "name": {
+                "modrinth": "No Chat Reports"
+            },
+            "id": {
+                "modrinth": "qQyHxfxd"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "NoChatReports-FABRIC-MC26.2-v2.20.5.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/qQyHxfxd/versions/HHDjKcBs/NoChatReports-FABRIC-MC26.2-v2.20.5.jar",
+                    "id": "HHDjKcBs",
+                    "parent_id": "qQyHxfxd",
+                    "hashes": {
+                        "sha512": "ea0e0cf1452c9bbc5ad2621a035ee432015b75dc2841596850fd9816b0f7d83748c74081db558ff913bb299862c4f6bfa396b6ce94c13fe95c139645f31e65da",
+                        "sha1": "0ae35b482eec67e92f8c1d282d0bf986162fd474"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 226061,
+                    "date_published": "2026-11-20T16:50:23.534273Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "ux9ROYkl900lMQFJ",
+            "pakku_links": [
+                "tXa32V3p1s0T1ST3"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "no-chat-restrictions"
+            },
+            "name": {
+                "modrinth": "No Chat Restrictions"
+            },
+            "id": {
+                "modrinth": "z440MEwJ"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "NoChatRestrictions-Fabric-MC26.2-v1.3.0.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/z440MEwJ/versions/Fd3Azi8B/NoChatRestrictions-Fabric-MC26.2-v1.3.0.jar",
+                    "id": "Fd3Azi8B",
+                    "parent_id": "z440MEwJ",
+                    "hashes": {
+                        "sha512": "9ac4eb97a9b049991c64d76d0e7963bc0b7fe1bd08de1d75aff002b64a9908aa31f75b1cd8cf37a4c8bbc6c0ae07216f84355f6eac522c13b66aee5e04e6650d",
+                        "sha1": "f23ae55e918bf2a8276e5f28f2eb2fce3dc2e2e4"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 13848,
+                    "date_published": "2026-11-18T20:59:07.101775Z"
                 }
             ]
         },
@@ -3002,6 +3128,43 @@
                     ],
                     "size": 2419949,
                     "date_published": "2026-06-18T09:37:54.945Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "wgZi4qguCpoWxlfS",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "scalablelux"
+            },
+            "name": {
+                "modrinth": "ScalableLux"
+            },
+            "id": {
+                "modrinth": "Ps1zyz6x"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "ScalableLux-fabric-0.3.0-alpha.0.3-all.jar",
+                    "mc_versions": [
+                        "26.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "alpha",
+                    "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/EKLUURiy/ScalableLux-fabric-0.3.0-alpha.0.3-all.jar",
+                    "id": "EKLUURiy",
+                    "parent_id": "Ps1zyz6x",
+                    "hashes": {
+                        "sha512": "ea1551c8728a726f6ee82fed3040af52791943ef99f6b63428ed770797f60677e0160975ad59ad0f51bcd4a4ec2b5da39c6913ab2379f2e25d2397132d469a94",
+                        "sha1": "d3637cc2fe15761ca66070e5916f17c80f03ba51"
+                    },
+                    "required_dependencies": [],
+                    "size": 193030,
+                    "date_published": "2026-07-09T12:25:09.283394Z"
                 }
             ]
         },
