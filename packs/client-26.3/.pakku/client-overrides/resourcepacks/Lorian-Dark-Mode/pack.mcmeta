@@ -1,0 +1,12 @@
+{
+  "pack": {
+    "description": "Lorian Dark Mode · Axiom\n§7配合 Default Dark Mode 使用",
+    "min_format": [
+      84,
+      0
+    ],
+    "max_format": [
+      97
+    ]
+  }
+}
