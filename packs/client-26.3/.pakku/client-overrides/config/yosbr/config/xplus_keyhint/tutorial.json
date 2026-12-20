@@ -1,0 +1,65 @@
+{
+  "developerId": "",
+  "defaultLanguage": "zh_cn",
+  "pages": [
+    {
+      "nameKey": "page.build",
+      "hints": [
+        {
+          "binding": "axiom.keybind.toggle_editor_ui",
+          "descriptionKey": "build.editor"
+        },
+        {
+          "binding": "axiom.keybind.context",
+          "descriptionKey": "build.context"
+        },
+        {
+          "binding": "key.pickItem",
+          "descriptionKey": "build.pick"
+        },
+        {
+          "binding": "key.lorian_arch_orbit.palette_editor",
+          "descriptionKey": "build.palette"
+        }
+      ]
+    },
+    {
+      "nameKey": "page.schematic",
+      "hints": [
+        {
+          "binding": "malilib:Litematica/openGuiMainMenu",
+          "descriptionKey": "schematic.open"
+        },
+        {
+          "binding": "malilib:Litematica/openGuiMaterialList",
+          "descriptionKey": "schematic.materials"
+        },
+        {
+          "binding": "malilib:Litematica/toggleAllRendering",
+          "descriptionKey": "schematic.render"
+        },
+        {
+          "binding": "malilib:MiniHUD/openConfigGui",
+          "descriptionKey": "hud.config"
+        }
+      ]
+    },
+    {
+      "nameKey": "page.tools",
+      "hints": [
+        {
+          "binding": "key.command",
+          "descriptionKey": "tools.command"
+        },
+        {
+          "binding": "key.radial.open",
+          "descriptionKey": "tools.radial"
+        },
+        {
+          "binding": "key.lorian_arch_orbit.open_config",
+          "descriptionKey": "tools.orbit"
+        }
+      ]
+    }
+  ]
+}

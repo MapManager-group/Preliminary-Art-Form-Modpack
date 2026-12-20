@@ -1,0 +1,16 @@
+{
+  "page.build": "建筑工具与选材",
+  "build.editor": "打开或关闭 Axiom 编辑器。",
+  "build.context": "打开 Axiom 上下文菜单。",
+  "build.pick": "选取准星指向的方块。",
+  "build.palette": "打开洛林调色盘编辑器，整理常用方块。",
+  "page.schematic": "投影与测量",
+  "schematic.open": "打开投影主菜单，加载原理图或调整投影位置。",
+  "schematic.materials": "查看当前投影的材料清单。",
+  "schematic.render": "显示或隐藏投影。",
+  "hud.config": "打开 MiniHUD 设置，选择坐标、朝向和亮度等信息。",
+  "page.tools": "命令与远景",
+  "tools.command": "输入命令。使用 WorldEdit 前请确认当前世界或服务器允许编辑。",
+  "tools.radial": "打开轮盘，选择建筑工具或服务器命令。部分命令需要服务器支持。",
+  "tools.orbit": "打开洛林工具箱设置。切换普通视距、Bobby 或 Voxy 时，请使用主菜单的远景入口。"
+}

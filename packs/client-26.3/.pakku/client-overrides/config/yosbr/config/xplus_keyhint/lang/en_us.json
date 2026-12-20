@@ -1,0 +1,16 @@
+{
+  "page.build": "Building and materials",
+  "build.editor": "Open or close the Axiom editor.",
+  "build.context": "Open the Axiom context menu.",
+  "build.pick": "Pick the block under the crosshair.",
+  "build.palette": "Edit your Arch Orbit block palette.",
+  "page.schematic": "Schematics and measurements",
+  "schematic.open": "Open Litematica to load or position a schematic.",
+  "schematic.materials": "View the material list for your schematic.",
+  "schematic.render": "Toggle schematic rendering.",
+  "hud.config": "Configure coordinates, facing and light overlays in MiniHUD.",
+  "page.tools": "Commands and view distance",
+  "tools.command": "Enter a command. Check your WorldEdit permissions first.",
+  "tools.radial": "Open the radial menu. Some commands require server support.",
+  "tools.orbit": "Open Arch Orbit settings. Use the main menu to switch between normal view distance, Bobby and Voxy."
+}
