@@ -41,6 +41,7 @@ description: 对照 Minecraft 实机与 Packsmith 实例，按功能整理 Mod�
 - 用 `pnpm --silent mp migration --from <id> --mc <版本> --loader <加载器> --loader-version <版本> --json` 评估新版。检查 `available`、`missing`、`manual` 和 `files`。逐项核对自有 JAR 的加载器和前置、资源包格式、脚本 API 与配置键。离线时加 `--offline`，仅使用现有证据，跳过联网搜寻和依赖解析。
 - 缺少适配时，先说清原项目提供的功能。用 `pnpm --silent mp deps search "<关键词>" --json` 找候选，再用 `pnpm --silent mp deps search <项目ID> --target <实例ID> --json` 查已登记实例的适配文件。默认 Modrinth，查询 CurseForge 加 `--platform curseforge`。列出项目 ID、发布 ID、版本范围、依赖差别和仍需实测的内容。只查到项目名称或新版尚未核实时标为待验证。由维护者决定沿用旧版、暂缓或试用替代项目。
 - 多实例增删更新按 `pnpm mp deps --help` 生成预览。检查退出码和各实例的 `issues`、`preview.changes`、`preview.diffPath`。逐个核对获批的实例和编号，用 `pnpm mp deps apply --prepared <编号> --target <实例ID>` 写入锁。锁变化后重新对照，避免继续使用旧审查。按需另行构建。
+- 检查每个实例的 `preview.reviews`。遇到 `skip-loader`，说明跳过的项目和加载器，保留 Pakku 的原始引用。遇到 `confirm-version`，列出平台指定版本、候选版本和 `fabric.mod.json` 允许的范围。仅在维护者明确接受该编号的所有版本差异后，给这一次 `deps apply` 加 `--accept-runtime`。不得复用其他编号的确认。
 
 ## 预览和应用选中的功能
 
